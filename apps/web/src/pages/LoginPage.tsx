@@ -23,7 +23,8 @@ import {
   Zap,
 } from 'lucide-react';
 import { useAuth } from '../auth/AuthContext';
-import { rawFetch } from '../lib/api';
+import { DEMO_MODE, rawFetch } from '../lib/api';
+import { useFetch } from '../lib/hooks';
 import { Spinner } from '../components/ui';
 import { initials } from '../lib/format';
 import { APP_VERSION, APP_YEAR } from '../lib/version';
@@ -86,6 +87,9 @@ export default function LoginPage() {
   const [error, setError] = useState('');
   const [demoUsers, setDemoUsers] = useState<DemoUser[]>([]);
   const [identity, setIdentity] = useState<{ name: string; legalName: string; logoUrl: string | null } | null>(null);
+  const { data: trial } = useFetch<{ daysLeft: number; expired: boolean; trialDays: number }>(
+    DEMO_MODE ? '/demo/trial' : null,
+  );
 
   useEffect(() => {
     let alive = true;
@@ -233,6 +237,11 @@ export default function LoginPage() {
           <span>Desarrollado por Yesterman Duboys Charón</span>
           <span>Año {APP_YEAR} · Versión {APP_VERSION}</span>
         </div>
+        {trial && !trial.expired && (
+          <p className="relative mt-2 text-[10px] text-blue-200/50">
+            Demostración pública · {trial.daysLeft} de {trial.trialDays} días de prueba restantes
+          </p>
+        )}
       </div>
 
       {/* Formulario */}

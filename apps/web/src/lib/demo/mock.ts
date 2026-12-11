@@ -1,5 +1,6 @@
 import {
   DEMO_EVENT_RESET,
+  TRIAL_DAYS,
   audit,
   dayEnd,
   dayStart,
@@ -13,6 +14,7 @@ import {
   sortByCreatedDesc,
   sortByDateDesc,
   todayISO,
+  trialStatus,
   uid,
   type DemoState,
   type Row,
@@ -316,6 +318,11 @@ const userModuleLabels = (state: DemoState, user: Row): string[] => {
 };
 
 // ── Autenticación ─────────────────────────────────────────────
+get('/demo/trial', (ctx) => {
+  const status = trialStatus(ctx.state);
+  return json({ demo: true, trialDays: TRIAL_DAYS, ...status });
+});
+
 get('/auth/identity', (ctx) =>
   json({
     name: ctx.state.entity.name ?? 'SiHGEM',

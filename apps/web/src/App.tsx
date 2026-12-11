@@ -17,6 +17,7 @@ import BudgetsPage from './pages/BudgetsPage';
 import EnergyPage from './pages/EnergyPage';
 import ReportsPage from './pages/ReportsPage';
 import BackupsPage from './pages/BackupsPage';
+import TrialGate from './components/TrialGate';
 import ForcePasswordChange from './auth/ForcePasswordChange';
 import TutorialTour from './components/TutorialTour';
 import { Card } from './components/ui';
@@ -63,30 +64,32 @@ function Gate({ any, roles, children }: { any: string[]; roles?: string[]; child
 
 export default function App() {
   return (
-    <Routes>
-      <Route path="/login" element={<LoginPage />} />
-      <Route element={<RequireAuth />}>
-        <Route element={<AppShell />}>
-          <Route index element={<Gate any={['dashboard.view']}><DashboardPage /></Gate>} />
-          <Route
-            path="seguridad"
-            element={<Gate any={['security.view', 'audit.view']} roles={['ADMIN', 'AUDITOR']}><SecurityPage /></Gate>}
-          />
-          <Route path="configuracion" element={<Gate any={['config.view']}><ConfigPage /></Gate>} />
-          <Route path="contabilidad" element={<Gate any={['accounting.view']}><AccountingPage /></Gate>} />
-          <Route path="costos" element={<Gate any={['costs.view']}><CostsPage /></Gate>} />
-          <Route path="finanzas" element={<Gate any={['finance.view']}><FinancePage /></Gate>} />
-          <Route path="inventarios" element={<Gate any={['inventory.view']}><InventoryPage /></Gate>} />
-          <Route path="activos" element={<Gate any={['assets.view']}><AssetsPage /></Gate>} />
-          <Route path="facturacion" element={<Gate any={['billing.view']}><BillingPage /></Gate>} />
-          <Route path="nomina" element={<Gate any={['payroll.view']}><PayrollPage /></Gate>} />
-          <Route path="presupuestos" element={<Gate any={['budgets.view']}><BudgetsPage /></Gate>} />
-          <Route path="energia" element={<Gate any={['energy.view']}><EnergyPage /></Gate>} />
-          <Route path="reportes" element={<Gate any={['reports.view']}><ReportsPage /></Gate>} />
-          <Route path="respaldo" element={<Gate any={['backups.create', 'backups.restore']}><BackupsPage /></Gate>} />
-          <Route path="*" element={<Navigate to="/" replace />} />
+    <TrialGate>
+      <Routes>
+        <Route path="/login" element={<LoginPage />} />
+        <Route element={<RequireAuth />}>
+          <Route element={<AppShell />}>
+            <Route index element={<Gate any={['dashboard.view']}><DashboardPage /></Gate>} />
+            <Route
+              path="seguridad"
+              element={<Gate any={['security.view', 'audit.view']} roles={['ADMIN', 'AUDITOR']}><SecurityPage /></Gate>}
+            />
+            <Route path="configuracion" element={<Gate any={['config.view']}><ConfigPage /></Gate>} />
+            <Route path="contabilidad" element={<Gate any={['accounting.view']}><AccountingPage /></Gate>} />
+            <Route path="costos" element={<Gate any={['costs.view']}><CostsPage /></Gate>} />
+            <Route path="finanzas" element={<Gate any={['finance.view']}><FinancePage /></Gate>} />
+            <Route path="inventarios" element={<Gate any={['inventory.view']}><InventoryPage /></Gate>} />
+            <Route path="activos" element={<Gate any={['assets.view']}><AssetsPage /></Gate>} />
+            <Route path="facturacion" element={<Gate any={['billing.view']}><BillingPage /></Gate>} />
+            <Route path="nomina" element={<Gate any={['payroll.view']}><PayrollPage /></Gate>} />
+            <Route path="presupuestos" element={<Gate any={['budgets.view']}><BudgetsPage /></Gate>} />
+            <Route path="energia" element={<Gate any={['energy.view']}><EnergyPage /></Gate>} />
+            <Route path="reportes" element={<Gate any={['reports.view']}><ReportsPage /></Gate>} />
+            <Route path="respaldo" element={<Gate any={['backups.create', 'backups.restore']}><BackupsPage /></Gate>} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Route>
         </Route>
-      </Route>
-    </Routes>
+      </Routes>
+    </TrialGate>
   );
 }

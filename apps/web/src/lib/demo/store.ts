@@ -19,6 +19,8 @@ export type Row = Record<string, any>;
 const STORAGE_KEY = 'sihgem.demo.state.v1';
 const RESET_MONTHS = 2;
 const FORMAT_DAYS = 366;
+/** Días de prueba de la demostración pública antes de pedir el paquete de instalación. */
+export const TRIAL_DAYS = 45;
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 const CLONE = <T>(value: T): T => JSON.parse(JSON.stringify(value)) as T;
@@ -46,6 +48,8 @@ export interface DemoState {
     cycleStartedAt: string;
     lastResetAt: string | null;
     lastFormatAt: string | null;
+    /** Inicio del período de prueba de 45 días (no lo reinicia el mantenimiento). */
+    trialStartedAt: string;
   };
   entity: Row;
   fiscalYears: Row[];
@@ -93,7 +97,7 @@ const buildInitialState = (): DemoState => {
 
   return {
     version: 1,
-    meta: { cycleStartedAt: now, lastResetAt: null, lastFormatAt: null },
+    meta: { cycleStartedAt: now, lastResetAt: null, lastFormatAt: null, trialStartedAt: now },
     entity: CLONE(seedData.entity),
     fiscalYears: CLONE(seedData.fiscalYears),
     accounts: CLONE(seedData.accounts),
@@ -235,6 +239,11 @@ export const loadState = (): DemoState => {
     state = null;
   }
   if (!state || !state.meta || state.version !== 1) state = buildInitialState();
+  if (!state.meta.trialStartedAt) {
+    // Compatibilidad con estados guardados antes del período de prueba.
+    state.meta.trialStartedAt = new Date().toISOString();
+    save(state);
+  }
   if (applyMaintenance(state)) save(state);
   cache = state;
   return state;
@@ -261,6 +270,28 @@ export const resetDemo = (mode: 'reset' | 'format' = 'reset'): void => {
 };
 
 export const DEMO_EVENT_RESET = EVENT_RESET;
+
+/**
+ * Estado del período de prueba de la demostración pública.
+ * Pasados TRIAL_DAYS desde el primer uso se debe solicitar el paquete de
+ * instalación; el mantenimiento periódico no reinicia este contador.
+ */
+export const trialStatus = (state: DemoState): {
+  startedAt: string;
+  expiresAt: string;
+  daysLeft: number;
+  expired: boolean;
+} => {
+  const started = new Date(state.meta.trialStartedAt);
+  const expires = addDays(started, TRIAL_DAYS);
+  const remaining = expires.getTime() - Date.now();
+  return {
+    startedAt: started.toISOString(),
+    expiresAt: expires.toISOString(),
+    daysLeft: Math.max(0, Math.ceil(remaining / DAY_MS)),
+    expired: remaining <= 0,
+  };
+};
 
 /** Identificadores y secuencias. */
 export const uid = (prefix = 'id'): string =>

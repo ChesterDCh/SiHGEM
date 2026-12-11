@@ -102,7 +102,21 @@ El sitio estático de GitHub Pages no puede ejecutar la API ni PostgreSQL, por l
 VITE_DEMO_MODE=true VITE_BASE=/SiHGEM/ npm run build
 ```
 
-Con `VITE_DEMO_MODE=true` las peticiones se resuelven con una API emulada en el navegador y los datos se guardan en `localStorage`. La plataforma arranca vacía (solo configuración y catálogos), las notificaciones se generan a partir de la actividad real y cada 2 meses se reinicia la actividad; a los 366 días se formatea todo excepto usuarios, credenciales y configuración base. El despliegue se configura en `.github/workflows/deploy-pages.yml`.
+Con `VITE_DEMO_MODE=true` las peticiones se resuelven con una API emulada en el navegador y los datos se guardan en `localStorage`. La plataforma arranca vacía (solo configuración y catálogos), las notificaciones se generan a partir de la actividad real y cada 2 meses se reinicia la actividad; a los 366 días se formatea todo excepto usuarios, credenciales y configuración base.
+
+La demostración pública tiene un **período de prueba de 45 días** desde el primer uso en cada navegador. Al vencer, la web muestra una pantalla que solicita el paquete de instalación de SiHGEM en lugar del login. El contador se guarda en `localStorage` y el mantenimiento periódico no lo reinicia.
+
+### Publicación en GitHub Pages
+
+Si Pages despliega desde la rama (`Deploy from a branch`), publique la demo compilada en `demo/`:
+
+```bash
+npm run demo:publish
+```
+
+El script compila con `VITE_DEMO_MODE=true` y `VITE_BASE=/SiHGEM/demo/`, copia el resultado a `demo/` y el `index.html` de la raíz redirige a esa carpeta. Así `https://<usuario>.github.io/<repo>/` muestra el login de SiHGEM y no el README del repositorio.
+
+Si prefiere desplegar desde GitHub Actions, cambie la fuente de Pages a **GitHub Actions** y ejecute manualmente el workflow `deploy-pages.yml` (queda disponible con `workflow_dispatch`).
 
 ## Acceso inicial
 

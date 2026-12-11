@@ -28,3 +28,4 @@ La cantidad de cambios se refleja en la versión del login:
 | 19 | Mantenimiento automático: reinicio de la actividad cada 2 meses y formateo del sitio a los 366 días conservando usuarios, credenciales y configuración base. |
 | 20 | Demostración pública para GitHub Pages: API emulada en el navegador con persistencia local, arranque limpio y datos solo de configuración y catálogos. |
 | 21 | Instalador web para MySQL/MariaDB (XAMPP/phpMyAdmin) con selección de módulos, datos de la entidad y administrador; cambio obligatorio de contraseña y tour guiado por módulos. |
+| 22 | Período de prueba de 45 días en la demostración pública con solicitud del paquete de instalación al vencer, y publicación de la demo compilada para GitHub Pages. |

@@ -1,8 +1,8 @@
 ﻿name: Deploy web to GitHub Pages
 
 on:
-  push:
-    branches: [main]
+  # La publicación automática por rama usa demo/ (ver README).
+  # Este workflow queda manual hasta que Pages use la fuente "GitHub Actions".
   workflow_dispatch:
 
 permissions:
