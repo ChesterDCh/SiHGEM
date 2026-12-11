@@ -1,52 +1,70 @@
-﻿# Publicación en GitHub (GitHub Pages)
+﻿# Publicación de la web en GitHub Pages
 
-Esta carpeta deja preparado el proyecto para publicarse como sitio estático en el subdominio de GitHub Pages:
+Esta carpeta deja preparado el proyecto para publicarse en el subdominio gratuito de GitHub:
 
 - `https://<tu-usuario>.github.io/<tu-repositorio>/`
+- Si el repositorio se llama `<tu-usuario>.github.io`: `https://<tu-usuario>.github.io/`
 
 ## Qué se publica
 
-GitHub Pages solo puede alojar contenido estático (frontend). Por eso la publicación incluye la **interfaz web** (`apps/web`).
+GitHub Pages solo aloja contenido estático. Se publica la **interfaz web** (`apps/web/dist`).
 
-La API (`apps/api`) y PostgreSQL **no** se ejecutan en GitHub Pages. Para que el login y los datos funcionen en internet, la API debe estar desplegada en un servidor público (VPS, Render, Railway, etc.) y la web debe apuntar a esa API con `VITE_API_URL`.
+La **API** (`apps/api`) y **PostgreSQL** no se ejecutan en GitHub Pages. Para que el login y los datos funcionen en internet, la API debe estar en un servidor público con HTTPS. La web apunta a ella mediante la variable `VITE_API_URL`.
 
-## Archivos preparados
+> Si publicas solo la web sin API pública, la pantalla de inicio carga, pero el login y los datos mostrarán error de conexión.
 
-- `.github/workflows/deploy-pages.yml`: compila y publica `apps/web/dist` en GitHub Pages.
-- `apps/web/public/.nojekyll`: evita procesamiento Jekyll.
-- `apps/web/public/404.html`: redirección SPA para rutas internas.
-- `apps/web/.env.pages.example`: variables para build público.
+## Archivos ya preparados
 
-## Pasos para publicarlo
+| Archivo | Función |
+| --- | --- |
+| `.github/workflows/deploy-pages.yml` | Compila `apps/web` y publica en GitHub Pages al hacer push a `main`. |
+| `apps/web/public/.nojekyll` | Evita el procesamiento de Jekyll. |
+| `apps/web/public/404.html` | Respaldo de rutas para el sitio estático. |
+| `apps/web/.env.pages.example` | Ejemplo de variable `VITE_API_URL`. |
+| `apps/web/vite.config.ts` | Usa `VITE_BASE` para servir bajo `/<repositorio>/`. |
+| `apps/web/src/main.tsx` | Usa `HashRouter` cuando la base no es `/`, evitando errores de rutas en Pages. |
+| `apps/web/src/lib/api.ts` | Usa `VITE_API_URL` si está definida; si no, `/api`. |
 
-1. Crea un repositorio en GitHub (puede ser público).
-2. Desde la carpeta del proyecto:
+## Pasos
 
-   ```powershell
-   git init
-   git add .
-   git commit -m "Publicar SiHGEM"
-   git branch -M main
-   git remote add origin https://github.com/<tu-usuario>/<tu-repositorio>.git
-   git push -u origin main
-   ```
+### 1. Crear el repositorio en GitHub
 
-3. En GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-4. Si el repositorio no se llama igual al dominio raíz, configura la base antes del build:
+Crea un repositorio (puede ser público) y copia su URL.
 
-   - Para `https://<usuario>.github.io/<repo>/` usa `VITE_BASE=/<repo>/`
-   - Para `https://<usuario>.github.io/` usa `VITE_BASE=/`
+### 2. Subir el proyecto
 
-   El workflow usa automáticamente `/<nombre-del-repo>/`.
-5. (Opcional, para conectar API real) en **Settings → Secrets and variables → Actions → Variables** crea:
-   - `VITE_API_URL` = `https://tu-api-publica.com/api`
+El proyecto ya es un repositorio Git local con la rama `main`:
 
-6. Ejecuta el workflow desde la pestaña **Actions** o haz un push a `main`.
+```powershell
+cd "E:\Proyectos\Sistema Integral Híbrido de Gestión Empresarial Mixta (SiHGEM)"
+git remote add origin https://github.com/<tu-usuario>/<tu-repositorio>.git
+git push -u origin main
+```
 
-## Visibilidad pública
+### 3. Activar GitHub Pages
 
-Un repositorio/página pública en GitHub Pages queda accesible desde cualquier IP con internet. No requiere VPN ni lista blanca de IPs.
+En GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 
-## Nota importante
+### 4. Configurar la API pública (opcional pero necesario para login)
 
-Si solo publicas la web en GitHub Pages sin API pública, la pantalla de inicio cargará, pero las funciones que consultan datos (login, catálogos, registros) mostrarán error de conexión a la API.
+En **Settings → Secrets and variables → Actions → Variables** crea:
+
+| Variable | Valor |
+| --- | --- |
+| `VITE_API_URL` | `https://tu-api-publica.com/api` |
+
+La URL debe ser **HTTPS**: una página de GitHub Pages es HTTPS y el navegador bloquea llamadas a APIs HTTP (contenido mixto).
+
+La base del sitio (`/<repositorio>/` o `/`) se calcula sola según el nombre del repositorio. Puedes forzarla con la variable `VITE_BASE`.
+
+### 5. Publicar
+
+Haz push a `main` o ejecuta **Actions → Deploy web to GitHub Pages → Run workflow**. La URL aparece en el job `deploy`.
+
+## Actualizar el sitio
+
+Cada push a `main` vuelve a compilar y publicar. Si cambias la API, actualiza `VITE_API_URL` y vuelve a ejecutar el workflow.
+
+## Visibilidad
+
+Un repositorio y un sitio de GitHub Pages públicos son accesibles desde cualquier IP con internet, sin VPN ni listas blancas. La API pública debe estar disponible también desde cualquier IP (ver `ACCESO_PUBLICO.md`).

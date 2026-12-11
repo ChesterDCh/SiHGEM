@@ -9,7 +9,8 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 5173,
-    host: 'localhost',
+    // Escucha en todas las interfaces para poder abrir la web desde otra IP.
+    host: true,
     proxy: {
       '/api': {
         target: 'http://localhost:4000',

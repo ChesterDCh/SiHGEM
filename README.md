@@ -256,11 +256,16 @@ SiHGEM/
 └─ .env.example            Variables de entorno de referencia
 ```
 
-## Publicación en GitHub Pages
+## Publicación y acceso público
 
 La interfaz web puede publicarse gratuitamente en `https://<usuario>.github.io/<repositorio>/`.
-La API y PostgreSQL deben alojarse en un servidor público y configurarse con `VITE_API_URL`.
-Consulte la guía completa en [GitHub/PUBLICAR_EN_GITHUB_PAGES.md](GitHub/PUBLICAR_EN_GITHUB_PAGES.md).
+La API y PostgreSQL deben alojarse en un servidor público con HTTPS y configurarse con `VITE_API_URL`.
+
+- [Publicar en GitHub Pages](GitHub/PUBLICAR_EN_GITHUB_PAGES.md)
+- [Acceso desde cualquier IP](GitHub/ACCESO_PUBLICO.md)
+
+La API escucha en `HOST=0.0.0.0` por defecto, por lo que puede abrirse desde cualquier IP de la red.
+`CORS_ORIGIN="*"` acepta GitHub Pages, IPs y túneles; restringirlo cuando exista un dominio fijo.
 
 ## Licencia
 

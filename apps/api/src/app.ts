@@ -50,9 +50,20 @@ export const createApp = () => {
   const app = express();
 
   app.use(securityHeaders);
+  const allowedOrigins = env.CORS_ORIGIN.split(',')
+    .map((origin) => origin.trim())
+    .filter(Boolean);
   app.use(
     cors({
-      origin: env.CORS_ORIGIN.split(',').map((origin) => origin.trim()),
+      // Con "*" se acepta cualquier origen (necesario para GitHub Pages o
+      // acceso por IP). Se refleja el origen para no romper `credentials`.
+      origin: (origin, callback) => {
+        if (!origin || allowedOrigins.includes('*') || allowedOrigins.includes(origin)) {
+          callback(null, true);
+        } else {
+          callback(null, false);
+        }
+      },
       credentials: true,
     }),
   );

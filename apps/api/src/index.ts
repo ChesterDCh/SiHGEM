@@ -2,10 +2,11 @@ import { createApp } from './app';
 import { env } from './config/env';
 import { prisma } from './lib/prisma';
 import { startBackupScheduler } from './services/backup.service';
+import os from 'os';
 
 const app = createApp();
 
-const server = app.listen(env.PORT, () => {
+const server = app.listen(env.PORT, env.HOST, () => {
   console.log('');
   console.log('  ███████╗██╗  ██╗ ██████╗ ███████╗███╗   ███╗');
   console.log('  ██╔════╝██║  ██║██╔════╝ ██╔════╝████╗ ████║');
@@ -14,8 +15,17 @@ const server = app.listen(env.PORT, () => {
   console.log('  ███████║██║  ██║╚██████╔╝███████╗██║ ╚═╝ ██║');
   console.log('  ╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝     ╚═╝');
   console.log('');
-  console.log(`  SiHGEM API escuchando en http://localhost:${env.PORT}`);
+  console.log(`  SiHGEM API escuchando en http://localhost:${env.PORT} (host ${env.HOST})`);
   console.log(`  Documentación Swagger: http://localhost:${env.PORT}/api/docs`);
+  if (env.HOST === '0.0.0.0') {
+    const addresses = Object.values(os.networkInterfaces())
+      .flat()
+      .filter((item) => item && item.family === 'IPv4' && !item.internal)
+      .map((item) => item!.address);
+    for (const address of addresses) {
+      console.log(`  Acceso desde la red local: http://${address}:${env.PORT}`);
+    }
+  }
   console.log('');
   startBackupScheduler();
 });
