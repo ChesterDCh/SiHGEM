@@ -4965,13 +4965,24 @@ get('/dashboard', (ctx) => {
       daysOverdue: Math.floor((now.getTime() - new Date(invoice.dueDate).getTime()) / 86400000),
     }))
     .sort((a, b) => b.daysOverdue - a.daysOverdue);
-  const lowStock = state.products
-    .filter((product) => product.active && product.type === 'PRODUCT')
-    .map((product) => {
-      const stock = stockOf(state, product.id);
-      return { id: product.id, code: product.code, name: product.name, unit: product.unit, stock, minStock: num(product.minStock) };
-    })
-    .filter((product) => product.stock <= product.minStock);
+  const lowStock = state.inventoryStock
+    .reduce<Row[]>((acc, row) => {
+      const product = state.products.find((item) => item.id === row.productId);
+      if (!product) return acc;
+      const existing = acc.find((item) => item.id === product.id);
+      if (existing) existing.stock = money(num(existing.stock) + num(row.quantity));
+      else
+        acc.push({
+          id: product.id,
+          code: product.code,
+          name: product.name,
+          unit: product.unit,
+          stock: num(row.quantity),
+          minStock: num(product.minStock),
+        });
+      return acc;
+    }, [])
+    .filter((product) => num(product.stock) <= num(product.minStock));
   const latestPayroll = [...state.payrollPeriods]
     .filter((period) => ['POSTED', 'PAID'].includes(period.status))
     .sort((a, b) => String(b.startDate).localeCompare(String(a.startDate)))[0];
