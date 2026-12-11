@@ -39,6 +39,8 @@ jobs:
           VITE_BASE: ${{ vars.VITE_BASE || (github.event.repository.name == format('{0}.github.io', github.repository_owner) && '/' || format('/{0}/', github.event.repository.name)) }}
           # API pública: Settings > Secrets and variables > Actions > Variables.
           VITE_API_URL: ${{ vars.VITE_API_URL }}
+          # Demostración pública sin servidor (API emulada en el navegador).
+          VITE_DEMO_MODE: ${{ vars.VITE_DEMO_MODE || 'true' }}
         run: npm run build
 
       - name: Add SPA fallback

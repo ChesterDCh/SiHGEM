@@ -8,6 +8,8 @@ SiHGEM integra configuración, seguridad, contabilidad, costos, finanzas, invent
 - API REST documentada con OpenAPI y visor interactivo.
 - Exportación de reportes a PDF y Excel.
 - Datos de demostración listos para validar todos los flujos.
+- **Demostración pública** en GitHub Pages sin servidor: la API se emula en el navegador (`VITE_DEMO_MODE=true`) con persistencia en `localStorage`, arranque limpio y mantenimiento automático (reinicio cada 2 meses, formateo a los 366 días conservando usuarios y credenciales).
+- **Instalador web** para MySQL/MariaDB en XAMPP/phpMyAdmin: elige módulos, datos de la entidad y administrador, y obliga a cambiar la contraseña con un tour guiado en el primer acceso.
 
 ## Stack
 
@@ -15,7 +17,7 @@ SiHGEM integra configuración, seguridad, contabilidad, costos, finanzas, invent
 | --- | --- |
 | Frontend | React 18, TypeScript, Vite, Tailwind CSS, React Router, lucide-react |
 | Backend | Node.js, Express 4, TypeScript, Zod |
-| Base de datos | PostgreSQL 16, Prisma ORM 5 |
+| Base de datos | PostgreSQL 16 (producción) o MySQL/MariaDB (instalador), Prisma ORM 5 |
 | Seguridad | JWT, bcrypt, RBAC por permisos granulares, bitácora de auditoría |
 | Reportes | PDF propio y SpreadsheetML 2003 (`.xls`) sin dependencias externas |
 | Monorepo | npm workspaces (`apps/api`, `apps/web`) |
@@ -78,6 +80,29 @@ npm run start
 ```
 
 La API sirve la aplicación compilada de `apps/web/dist` en <http://localhost:4000>. El frontend usa rutas SPA con respaldo a `index.html`.
+
+## Instalador web (MySQL / MariaDB / XAMPP)
+
+Para instalar SiHGEM sobre MySQL o MariaDB (por ejemplo en XAMPP con phpMyAdmin) use el instalador PHP incluido:
+
+```text
+http://localhost/<carpeta-del-proyecto>/installer/
+```
+
+El asistente comprueba requisitos, crea la base de datos, solicita los datos de la entidad, permite elegir módulos, crea el administrador (por defecto `root` / `Admin123*`) y deja la plataforma limpia, sin datos de ejemplo. El primer acceso obliga a cambiar la contraseña y muestra un tour guiado por los módulos. También lo reciben los trabajadores creados desde Recursos Humanos.
+
+Detalles, requisitos y solución de problemas: [`installer/README.md`](installer/README.md).
+
+## Demostración pública (GitHub Pages)
+
+El sitio estático de GitHub Pages no puede ejecutar la API ni PostgreSQL, por lo que el build público activa la demostración:
+
+```bash
+# apps/web
+VITE_DEMO_MODE=true VITE_BASE=/SiHGEM/ npm run build
+```
+
+Con `VITE_DEMO_MODE=true` las peticiones se resuelven con una API emulada en el navegador y los datos se guardan en `localStorage`. La plataforma arranca vacía (solo configuración y catálogos), las notificaciones se generan a partir de la actividad real y cada 2 meses se reinicia la actividad; a los 366 días se formatea todo excepto usuarios, credenciales y configuración base. El despliegue se configura en `.github/workflows/deploy-pages.yml`.
 
 ## Acceso inicial
 

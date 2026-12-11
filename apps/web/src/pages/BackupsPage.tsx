@@ -11,7 +11,7 @@ import { useAuth } from '../auth/AuthContext';
 import { useConfirm } from '../components/Confirm';
 import { Card, CardHeader, EmptyState, ErrorBox, Field, LoadingBlock, PageHeader } from '../components/ui';
 import { useToast } from '../components/Toast';
-import { API_BASE, downloadFile, getToken } from '../lib/api';
+import { downloadFile, getToken, rawFetch } from '../lib/api';
 import { fmtDate } from '../lib/format';
 import { useFetch } from '../lib/hooks';
 
@@ -90,7 +90,7 @@ export default function BackupsPage() {
     setRestoring(true);
     setReport(null);
     try {
-      const response = await fetch(`${API_BASE}/backups/restore`, {
+      const response = await rawFetch('/backups/restore', {
         method: 'POST',
         headers: {
           Authorization: `Bearer ${getToken() ?? ''}`,

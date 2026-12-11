@@ -13,6 +13,9 @@
     "db:migrate": "prisma migrate dev --name init",
     "db:seed": "tsx prisma/seed.ts",
     "db:reset": "prisma db push --force-reset && tsx prisma/seed.ts",
+    "db:clean": "tsx prisma/maintenance.ts reset",
+    "db:format": "tsx prisma/maintenance.ts format",
+    "db:maintenance": "tsx prisma/maintenance.ts status",
     "db:studio": "prisma studio",
     "seed": "tsx prisma/seed.ts"
   },

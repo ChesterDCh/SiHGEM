@@ -17,6 +17,8 @@ import BudgetsPage from './pages/BudgetsPage';
 import EnergyPage from './pages/EnergyPage';
 import ReportsPage from './pages/ReportsPage';
 import BackupsPage from './pages/BackupsPage';
+import ForcePasswordChange from './auth/ForcePasswordChange';
+import TutorialTour from './components/TutorialTour';
 import { Card } from './components/ui';
 
 function RequireAuth() {
@@ -35,7 +37,13 @@ function RequireAuth() {
     );
   }
   if (!user) return <Navigate to="/login" replace state={{ from: location.pathname }} />;
-  return <Outlet />;
+  if (user.mustChangePassword) return <ForcePasswordChange />;
+  return (
+    <>
+      <Outlet />
+      {user.tourPending && <TutorialTour />}
+    </>
+  );
 }
 
 function Gate({ any, roles, children }: { any: string[]; roles?: string[]; children: React.ReactNode }) {

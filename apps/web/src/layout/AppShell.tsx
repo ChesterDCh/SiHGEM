@@ -42,39 +42,41 @@ interface NavItem {
   any?: string[];
   roles?: string[];
   end?: boolean;
+  /** Clave del módulo; si la instalación lo deshabilitó no se muestra. */
+  module?: string;
 }
 
 const NAV_GROUPS: Array<{ section: string; items: NavItem[] }> = [
   {
     section: 'General',
-    items: [{ to: '/', label: 'Panel de control', icon: LayoutDashboard, perm: 'dashboard.view', end: true }],
+    items: [{ to: '/', label: 'Panel de control', icon: LayoutDashboard, perm: 'dashboard.view', end: true, module: 'dashboard' }],
   },
   {
     section: 'Contabilidad y finanzas',
     items: [
-      { to: '/contabilidad', label: 'Contabilidad General', icon: BookOpenCheck, perm: 'accounting.view' },
-      { to: '/costos', label: 'Costos y Procesos', icon: Factory, perm: 'costs.view' },
-      { to: '/finanzas', label: 'Finanzas, Caja y Banco', icon: Landmark, perm: 'finance.view' },
-      { to: '/presupuestos', label: 'Presupuestos', icon: ChartPie, perm: 'budgets.view' },
+      { to: '/contabilidad', label: 'Contabilidad General', icon: BookOpenCheck, perm: 'accounting.view', module: 'accounting' },
+      { to: '/costos', label: 'Costos y Procesos', icon: Factory, perm: 'costs.view', module: 'costs' },
+      { to: '/finanzas', label: 'Finanzas, Caja y Banco', icon: Landmark, perm: 'finance.view', module: 'finance' },
+      { to: '/presupuestos', label: 'Presupuestos', icon: ChartPie, perm: 'budgets.view', module: 'budgets' },
     ],
   },
   {
     section: 'Operaciones',
     items: [
-      { to: '/facturacion', label: 'Facturación', icon: ReceiptText, perm: 'billing.view' },
-      { to: '/inventarios', label: 'Inventarios', icon: Boxes, perm: 'inventory.view' },
-      { to: '/activos', label: 'Activos Fijos', icon: Building2, perm: 'assets.view' },
-      { to: '/nomina', label: 'Nómina', icon: UsersRound, perm: 'payroll.view' },
-      { to: '/energia', label: 'Gestión Energética', icon: Zap, perm: 'energy.view' },
+      { to: '/facturacion', label: 'Facturación', icon: ReceiptText, perm: 'billing.view', module: 'billing' },
+      { to: '/inventarios', label: 'Inventarios', icon: Boxes, perm: 'inventory.view', module: 'inventory' },
+      { to: '/activos', label: 'Activos Fijos', icon: Building2, perm: 'assets.view', module: 'assets' },
+      { to: '/nomina', label: 'Nómina', icon: UsersRound, perm: 'payroll.view', module: 'payroll' },
+      { to: '/energia', label: 'Gestión Energética', icon: Zap, perm: 'energy.view', module: 'energy' },
     ],
   },
   {
     section: 'Sistema',
     items: [
-      { to: '/reportes', label: 'Reportes y Exportaciones', icon: FileBarChart2, perm: 'reports.view' },
-      { to: '/configuracion', label: 'Configuración', icon: Settings2, perm: 'config.view' },
-      { to: '/respaldo', label: 'Copias de Seguridad', icon: DatabaseBackup, any: ['backups.create', 'backups.restore'] },
-      { to: '/seguridad', label: 'Seguridad y Auditoría', icon: ShieldCheck, any: ['security.view', 'audit.view'], roles: ['ADMIN', 'AUDITOR'] },
+      { to: '/reportes', label: 'Reportes y Exportaciones', icon: FileBarChart2, perm: 'reports.view', module: 'reports' },
+      { to: '/configuracion', label: 'Configuración', icon: Settings2, perm: 'config.view', module: 'config' },
+      { to: '/respaldo', label: 'Copias de Seguridad', icon: DatabaseBackup, any: ['backups.create', 'backups.restore'], module: 'backups' },
+      { to: '/seguridad', label: 'Seguridad y Auditoría', icon: ShieldCheck, any: ['security.view', 'audit.view'], roles: ['ADMIN', 'AUDITOR'], module: 'security' },
     ],
   },
 ];
@@ -221,10 +223,16 @@ export default function AppShell() {
     navigate('/login');
   };
 
+  const enabledModules: string[] | null = Array.isArray(masters?.entity?.enabledModules)
+    ? (masters.entity.enabledModules as string[])
+    : null;
+  const moduleEnabled = (item: NavItem) => !item.module || !enabledModules || enabledModules.includes(item.module);
+
   const visibleGroups = NAV_GROUPS.map((group) => ({
     ...group,
     items: group.items.filter(
       (item) =>
+        moduleEnabled(item) &&
         (!item.roles || item.roles.includes(user?.role.code ?? '')) &&
         (item.any ? canAny(item.any) : can(item.perm)),
     ),
@@ -318,7 +326,7 @@ export default function AppShell() {
           <nav className="flex-1 overflow-y-auto overflow-x-hidden px-2 py-3">
             {NAV_GROUPS.map((group) => {
               const items = group.items.filter((item) =>
-                item.any ? canAny(item.any) : can(item.perm),
+                moduleEnabled(item) && (item.any ? canAny(item.any) : can(item.perm)),
               );
               if (!items.length) return null;
               return (

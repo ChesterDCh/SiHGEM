@@ -9,7 +9,7 @@
  * registrarse en `docs/CHANGELOG.md`.
  */
 export const APP_YEAR = 2026;
-export const CHANGE_COUNT = 17;
+export const CHANGE_COUNT = 21;
 
 export function formatAppVersion(changes: number, year: number = APP_YEAR): string {
   if (changes <= 99) {

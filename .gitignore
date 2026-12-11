@@ -11,3 +11,9 @@ backups/
 .pgbin/
 *.tsbuildinfo
 .DS_Store
+
+# Instalador
+installer/installed.lock
+installer/storage/*
+!installer/storage/.htaccess
+apps/api/prisma/schema.mysql.prisma

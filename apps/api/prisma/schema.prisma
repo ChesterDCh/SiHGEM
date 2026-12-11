@@ -29,6 +29,10 @@ model User {
   employeeId     String?        @unique
   employee       Employee?      @relation(fields: [employeeId], references: [id], onDelete: SetNull)
   credentialsSet Boolean        @default(true)
+  /// Obliga a cambiar la contraseña en el próximo acceso (instalación / restablecimiento).
+  mustChangePassword Boolean    @default(false)
+  /// Muestra el tour guiado por los módulos en el próximo acceso.
+  tourPending    Boolean        @default(false)
   lastLoginAt    DateTime?
   createdAt      DateTime       @default(now())
   updatedAt      DateTime       @updatedAt
@@ -108,6 +112,8 @@ model EntityConfig {
   fiscalYearStartMonth Int      @default(1)
   logoUrl              String?
   footerNote           String?
+  /// Claves de los módulos habilitados durante la instalación. Null = todos.
+  enabledModules       Json?
   updatedAt            DateTime @updatedAt
 
   @@map("entity_config")
@@ -199,6 +205,17 @@ model Sequence {
   value Int    @default(0)
 
   @@map("sequences")
+}
+
+// Estado del mantenimiento automático (restablecimiento y formateo).
+model MaintenanceState {
+  id             String    @id @default("main")
+  cycleStartedAt DateTime  @default(now())
+  lastResetAt    DateTime?
+  lastFormatAt   DateTime?
+  updatedAt      DateTime  @updatedAt
+
+  @@map("maintenance_state")
 }
 
 // ─────────────────────────────────────────────────────────────

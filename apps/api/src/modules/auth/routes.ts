@@ -272,6 +272,7 @@ router.post(
         username: parsed.data.username,
         passwordHash: await hashPassword(parsed.data.password),
         credentialsSet: true,
+        tourPending: true,
       },
     });
     await audit(req, {
@@ -312,7 +313,10 @@ router.post(
 
     await prisma.user.update({
       where: { id: user.id },
-      data: { passwordHash: await hashPassword(parsed.data.newPassword) },
+      data: {
+        passwordHash: await hashPassword(parsed.data.newPassword),
+        mustChangePassword: false,
+      },
     });
     await audit(req, {
       module: 'security',
@@ -321,6 +325,18 @@ router.post(
       entityId: user.id,
     });
     res.json({ message: 'Contraseña actualizada correctamente.' });
+  }),
+);
+
+router.post(
+  '/complete-tour',
+  authenticate,
+  ah(async (req, res) => {
+    await prisma.user.update({
+      where: { id: req.authUser!.id },
+      data: { tourPending: false },
+    });
+    res.json({ message: 'Tour completado.' });
   }),
 );
 

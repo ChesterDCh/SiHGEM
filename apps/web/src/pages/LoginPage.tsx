@@ -23,7 +23,7 @@ import {
   Zap,
 } from 'lucide-react';
 import { useAuth } from '../auth/AuthContext';
-import { API_BASE } from '../lib/api';
+import { rawFetch } from '../lib/api';
 import { Spinner } from '../components/ui';
 import { initials } from '../lib/format';
 import { APP_VERSION, APP_YEAR } from '../lib/version';
@@ -89,7 +89,7 @@ export default function LoginPage() {
 
   useEffect(() => {
     let alive = true;
-    fetch(`${API_BASE}/auth/identity`)
+    rawFetch('/auth/identity')
       .then((response) => (response.ok ? response.json() : null))
       .then((data) => {
         if (alive && data) setIdentity(data);
@@ -102,7 +102,7 @@ export default function LoginPage() {
 
   useEffect(() => {
     let alive = true;
-    fetch(`${API_BASE}/auth/demo-users`)
+    rawFetch('/auth/demo-users')
       .then((response) => (response.ok ? response.json() : []))
       .then((data: DemoUser[]) => {
         if (alive) setDemoUsers(Array.isArray(data) ? data : []);

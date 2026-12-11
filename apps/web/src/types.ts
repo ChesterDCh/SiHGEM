@@ -17,6 +17,8 @@ export interface AuthUser {
   idNumber: string | null;
   employeeId: string | null;
   credentialsSet: boolean;
+  mustChangePassword?: boolean;
+  tourPending?: boolean;
   readOnly: boolean;
   onboarding: OnboardingState | null;
   role: { id: string; code: string; name: string; department: string | null };
@@ -50,6 +52,7 @@ export interface EntityConfig {
   fiscalYearStartMonth: number;
   logoUrl: string | null;
   footerNote: string | null;
+  enabledModules?: string[] | null;
 }
 
 export interface Account {

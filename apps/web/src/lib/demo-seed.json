@@ -1,0 +1,2094 @@
+{
+  "entity": {
+    "id": "main",
+    "name": "SiHGEM",
+    "legalName": "SiHGEM · Sistema Integral Híbrido de Gestión Empresarial Mixta",
+    "taxId": "NIT 900.215.478-6",
+    "address": "Calle 27 # 12-45, Vedado, La Habana, Cuba",
+    "phone": "+53 7 832 4455",
+    "email": "contacto@sihgem.cu",
+    "currency": "CUP",
+    "currencySymbol": "$",
+    "taxRate": 16,
+    "fiscalYearStartMonth": 1,
+    "logoUrl": null,
+    "footerNote": "SiHGEM · Gestión empresarial integrada · Documento generado automáticamente",
+    "updatedAt": "2026-12-11T06:10:54.523Z"
+  },
+  "fiscalYears": [
+    {
+      "id": "cmxil7t18001xnw4miocpcmcp",
+      "name": "Ejercicio Fiscal 2026",
+      "startDate": "2026-01-01T15:00:00.000Z",
+      "endDate": "2027-01-01T04:59:59.000Z",
+      "status": "OPEN",
+      "isCurrent": true,
+      "createdAt": "2026-12-11T06:10:54.524Z"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "cmxil7t2a001znw4malns1ahb",
+      "code": "1",
+      "name": "ACTIVO",
+      "type": "ASSET",
+      "parentId": null,
+      "isPostable": false,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.562Z"
+    },
+    {
+      "id": "cmxil7t2b0021nw4m70q5xyjr",
+      "code": "11",
+      "name": "Activo corriente",
+      "type": "ASSET",
+      "parentId": "cmxil7t2a001znw4malns1ahb",
+      "isPostable": false,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.563Z"
+    },
+    {
+      "id": "cmxil7t2c0023nw4mtvpinmws",
+      "code": "1100",
+      "name": "Caja general",
+      "type": "ASSET",
+      "parentId": "cmxil7t2b0021nw4m70q5xyjr",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.564Z"
+    },
+    {
+      "id": "cmxil7t2c0025nw4mopdxvjq5",
+      "code": "1110",
+      "name": "Bancos",
+      "type": "ASSET",
+      "parentId": "cmxil7t2b0021nw4m70q5xyjr",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.565Z"
+    },
+    {
+      "id": "cmxil7t2d0027nw4mh4b9qye9",
+      "code": "1200",
+      "name": "Cuentas por cobrar a clientes",
+      "type": "ASSET",
+      "parentId": "cmxil7t2b0021nw4m70q5xyjr",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.566Z"
+    },
+    {
+      "id": "cmxil7t2f0029nw4m0r9b4wn1",
+      "code": "1210",
+      "name": "Otras cuentas por cobrar",
+      "type": "ASSET",
+      "parentId": "cmxil7t2b0021nw4m70q5xyjr",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.567Z"
+    },
+    {
+      "id": "cmxil7t2g002bnw4mwc854tmx",
+      "code": "1300",
+      "name": "Inventario de mercancías",
+      "type": "ASSET",
+      "parentId": "cmxil7t2b0021nw4m70q5xyjr",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.568Z"
+    },
+    {
+      "id": "cmxil7t2h002dnw4mk4zpod6t",
+      "code": "1310",
+      "name": "Inventario en tránsito",
+      "type": "ASSET",
+      "parentId": "cmxil7t2b0021nw4m70q5xyjr",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.570Z"
+    },
+    {
+      "id": "cmxil7t2i002fnw4m22147v1e",
+      "code": "1400",
+      "name": "Activos fijos",
+      "type": "ASSET",
+      "parentId": "cmxil7t2b0021nw4m70q5xyjr",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.571Z"
+    },
+    {
+      "id": "cmxil7t2j002hnw4mjtgfmbws",
+      "code": "1410",
+      "name": "Depreciación acumulada",
+      "type": "ASSET",
+      "parentId": "cmxil7t2b0021nw4m70q5xyjr",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.571Z"
+    },
+    {
+      "id": "cmxil7t2k002jnw4mcriks8li",
+      "code": "2",
+      "name": "PASIVO",
+      "type": "LIABILITY",
+      "parentId": null,
+      "isPostable": false,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.572Z"
+    },
+    {
+      "id": "cmxil7t2k002lnw4m3qb8q3lw",
+      "code": "21",
+      "name": "Pasivo corriente",
+      "type": "LIABILITY",
+      "parentId": "cmxil7t2k002jnw4mcriks8li",
+      "isPostable": false,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.573Z"
+    },
+    {
+      "id": "cmxil7t2l002nnw4m6bwgo34l",
+      "code": "2100",
+      "name": "Cuentas por pagar a proveedores",
+      "type": "LIABILITY",
+      "parentId": "cmxil7t2k002lnw4m3qb8q3lw",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.573Z"
+    },
+    {
+      "id": "cmxil7t2m002pnw4mea173uwp",
+      "code": "2110",
+      "name": "Gastos acumulados por pagar",
+      "type": "LIABILITY",
+      "parentId": "cmxil7t2k002lnw4m3qb8q3lw",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.574Z"
+    },
+    {
+      "id": "cmxil7t2m002rnw4mx78lyx4l",
+      "code": "2200",
+      "name": "Préstamos bancarios",
+      "type": "LIABILITY",
+      "parentId": "cmxil7t2k002lnw4m3qb8q3lw",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.575Z"
+    },
+    {
+      "id": "cmxil7t2n002tnw4mqpa7423b",
+      "code": "2300",
+      "name": "Salarios por pagar",
+      "type": "LIABILITY",
+      "parentId": "cmxil7t2k002lnw4m3qb8q3lw",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.575Z"
+    },
+    {
+      "id": "cmxil7t2o002vnw4mkjvh9wkk",
+      "code": "2410",
+      "name": "IVA por pagar",
+      "type": "LIABILITY",
+      "parentId": "cmxil7t2k002lnw4m3qb8q3lw",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.576Z"
+    },
+    {
+      "id": "cmxil7t2o002xnw4me2cfqqdb",
+      "code": "2420",
+      "name": "Retenciones por pagar",
+      "type": "LIABILITY",
+      "parentId": "cmxil7t2k002lnw4m3qb8q3lw",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.577Z"
+    },
+    {
+      "id": "cmxil7t2p002znw4mvenftn62",
+      "code": "2430",
+      "name": "Seguridad social por pagar",
+      "type": "LIABILITY",
+      "parentId": "cmxil7t2k002lnw4m3qb8q3lw",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.577Z"
+    },
+    {
+      "id": "cmxil7t2q0031nw4mmdsg7hu0",
+      "code": "2500",
+      "name": "Impuestos por pagar",
+      "type": "LIABILITY",
+      "parentId": "cmxil7t2k002lnw4m3qb8q3lw",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.578Z"
+    },
+    {
+      "id": "cmxil7t2q0033nw4myzk1iuvv",
+      "code": "3",
+      "name": "PATRIMONIO",
+      "type": "EQUITY",
+      "parentId": null,
+      "isPostable": false,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.579Z"
+    },
+    {
+      "id": "cmxil7t2r0035nw4mpiquq08n",
+      "code": "3100",
+      "name": "Capital social",
+      "type": "EQUITY",
+      "parentId": "cmxil7t2q0033nw4myzk1iuvv",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.579Z"
+    },
+    {
+      "id": "cmxil7t2s0037nw4mqzi8kop5",
+      "code": "3200",
+      "name": "Reservas y resultados",
+      "type": "EQUITY",
+      "parentId": "cmxil7t2q0033nw4myzk1iuvv",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.580Z"
+    },
+    {
+      "id": "cmxil7t2s0039nw4m5di25hll",
+      "code": "4",
+      "name": "INGRESOS",
+      "type": "INCOME",
+      "parentId": null,
+      "isPostable": false,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.581Z"
+    },
+    {
+      "id": "cmxil7t2t003bnw4m3vpzbf5p",
+      "code": "4100",
+      "name": "Ventas de mercancías",
+      "type": "INCOME",
+      "parentId": "cmxil7t2s0039nw4m5di25hll",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.581Z"
+    },
+    {
+      "id": "cmxil7t2u003dnw4m830oefi6",
+      "code": "4110",
+      "name": "Ingresos por servicios",
+      "type": "INCOME",
+      "parentId": "cmxil7t2s0039nw4m5di25hll",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.582Z"
+    },
+    {
+      "id": "cmxil7t2v003fnw4mhdo3z2iy",
+      "code": "4900",
+      "name": "Otros ingresos",
+      "type": "INCOME",
+      "parentId": "cmxil7t2s0039nw4m5di25hll",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.583Z"
+    },
+    {
+      "id": "cmxil7t2w003hnw4m2m163eaa",
+      "code": "4910",
+      "name": "Ganancia por baja de activos",
+      "type": "INCOME",
+      "parentId": "cmxil7t2s0039nw4m5di25hll",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.584Z"
+    },
+    {
+      "id": "cmxil7t2x003jnw4menwhv1jt",
+      "code": "5",
+      "name": "COSTOS",
+      "type": "COST",
+      "parentId": null,
+      "isPostable": false,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.586Z"
+    },
+    {
+      "id": "cmxil7t2z003lnw4mz1cai97v",
+      "code": "5100",
+      "name": "Costo de ventas",
+      "type": "COST",
+      "parentId": "cmxil7t2x003jnw4menwhv1jt",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.587Z"
+    },
+    {
+      "id": "cmxil7t30003nnw4mbt93ijoq",
+      "code": "5150",
+      "name": "Costos aplicados",
+      "type": "COST",
+      "parentId": "cmxil7t2x003jnw4menwhv1jt",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.588Z"
+    },
+    {
+      "id": "cmxil7t30003pnw4mw90ud24j",
+      "code": "6",
+      "name": "GASTOS",
+      "type": "EXPENSE",
+      "parentId": null,
+      "isPostable": false,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.589Z"
+    },
+    {
+      "id": "cmxil7t31003rnw4mshk1h9t6",
+      "code": "6100",
+      "name": "Gastos de salarios",
+      "type": "EXPENSE",
+      "parentId": "cmxil7t30003pnw4mw90ud24j",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.589Z"
+    },
+    {
+      "id": "cmxil7t32003tnw4mgedk5l7t",
+      "code": "6110",
+      "name": "Alquileres",
+      "type": "EXPENSE",
+      "parentId": "cmxil7t30003pnw4mw90ud24j",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.590Z"
+    },
+    {
+      "id": "cmxil7t33003vnw4mszl4bbip",
+      "code": "6120",
+      "name": "Servicios públicos",
+      "type": "EXPENSE",
+      "parentId": "cmxil7t30003pnw4mw90ud24j",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.591Z"
+    },
+    {
+      "id": "cmxil7t33003xnw4mr2fn04i9",
+      "code": "6130",
+      "name": "Mantenimiento y reparaciones",
+      "type": "EXPENSE",
+      "parentId": "cmxil7t30003pnw4mw90ud24j",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.592Z"
+    },
+    {
+      "id": "cmxil7t34003znw4mi4ig8sr5",
+      "code": "6140",
+      "name": "Energía y combustibles",
+      "type": "EXPENSE",
+      "parentId": "cmxil7t30003pnw4mw90ud24j",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.592Z"
+    },
+    {
+      "id": "cmxil7t350041nw4m96yj7gh2",
+      "code": "6150",
+      "name": "Depreciación",
+      "type": "EXPENSE",
+      "parentId": "cmxil7t30003pnw4mw90ud24j",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.593Z"
+    },
+    {
+      "id": "cmxil7t350043nw4m9p2k3mxk",
+      "code": "6200",
+      "name": "Gastos generales de administración",
+      "type": "EXPENSE",
+      "parentId": "cmxil7t30003pnw4mw90ud24j",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.594Z"
+    },
+    {
+      "id": "cmxil7t360045nw4mr6lheuq4",
+      "code": "6210",
+      "name": "Publicidad y promoción",
+      "type": "EXPENSE",
+      "parentId": "cmxil7t30003pnw4mw90ud24j",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.594Z"
+    },
+    {
+      "id": "cmxil7t370047nw4mhad8lhbx",
+      "code": "6220",
+      "name": "Transporte y fletes",
+      "type": "EXPENSE",
+      "parentId": "cmxil7t30003pnw4mw90ud24j",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.595Z"
+    },
+    {
+      "id": "cmxil7t370049nw4m791lv52m",
+      "code": "6300",
+      "name": "Intereses y comisiones",
+      "type": "EXPENSE",
+      "parentId": "cmxil7t30003pnw4mw90ud24j",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.596Z"
+    },
+    {
+      "id": "cmxil7t38004bnw4mo2w9ahh0",
+      "code": "6900",
+      "name": "Pérdida por baja de activos",
+      "type": "EXPENSE",
+      "parentId": "cmxil7t30003pnw4mw90ud24j",
+      "isPostable": true,
+      "active": true,
+      "description": null,
+      "createdAt": "2026-12-11T06:10:54.596Z"
+    }
+  ],
+  "costCenters": [
+    {
+      "id": "cmxil7t39004cnw4m3cnlrmca",
+      "code": "CC-ADM",
+      "name": "Administración General",
+      "manager": "Ana María Rodríguez",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.597Z"
+    },
+    {
+      "id": "cmxil7t3b004fnw4mkg5m7zeh",
+      "code": "CC-LOG",
+      "name": "Logística y Transporte",
+      "manager": "Manuel Díaz",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.600Z"
+    },
+    {
+      "id": "cmxil7t3a004enw4md195n09u",
+      "code": "CC-PRO",
+      "name": "Producción y Servicios",
+      "manager": "Roberto Valdés",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.599Z"
+    },
+    {
+      "id": "cmxil7t3c004gnw4m4lcivphu",
+      "code": "CC-SER",
+      "name": "Servicios Técnicos",
+      "manager": "Dariel Suárez",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.601Z"
+    },
+    {
+      "id": "cmxil7t3a004dnw4mfw7qq4yw",
+      "code": "CC-VEN",
+      "name": "Ventas y Comercialización",
+      "manager": "María Elena Torres",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.598Z"
+    }
+  ],
+  "expenseElements": [
+    {
+      "id": "cmxil7t3e004knw4mjaxnz5gq",
+      "code": "ELE-ALQ",
+      "name": "Alquiler de locales",
+      "accountId": "cmxil7t32003tnw4mgedk5l7t",
+      "description": "Arrendamientos",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.603Z",
+      "account": {
+        "code": "6110",
+        "name": "Alquileres"
+      }
+    },
+    {
+      "id": "cmxil7t3h004qnw4m5pq9xgyq",
+      "code": "ELE-COMB",
+      "name": "Combustible",
+      "accountId": "cmxil7t34003znw4mi4ig8sr5",
+      "description": "Combustible y lubricantes",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.605Z",
+      "account": {
+        "code": "6140",
+        "name": "Energía y combustibles"
+      }
+    },
+    {
+      "id": "cmxil7t3h004snw4m9wwtjchw",
+      "code": "ELE-DEP",
+      "name": "Depreciación de activos",
+      "accountId": "cmxil7t350041nw4m96yj7gh2",
+      "description": "Depreciación",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.606Z",
+      "account": {
+        "code": "6150",
+        "name": "Depreciación"
+      }
+    },
+    {
+      "id": "cmxil7t3g004onw4my7lmf5h9",
+      "code": "ELE-ENE",
+      "name": "Electricidad",
+      "accountId": "cmxil7t34003znw4mi4ig8sr5",
+      "description": "Energía eléctrica",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.604Z",
+      "account": {
+        "code": "6140",
+        "name": "Energía y combustibles"
+      }
+    },
+    {
+      "id": "cmxil7t3i004unw4mb7og0vej",
+      "code": "ELE-GEN",
+      "name": "Gastos generales",
+      "accountId": "cmxil7t350043nw4m9p2k3mxk",
+      "description": "Administración",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.606Z",
+      "account": {
+        "code": "6200",
+        "name": "Gastos generales de administración"
+      }
+    },
+    {
+      "id": "cmxil7t3i004wnw4m6bwsajhl",
+      "code": "ELE-INT",
+      "name": "Intereses bancarios",
+      "accountId": "cmxil7t370049nw4m791lv52m",
+      "description": "Servicios financieros",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.607Z",
+      "account": {
+        "code": "6300",
+        "name": "Intereses y comisiones"
+      }
+    },
+    {
+      "id": "cmxil7t3f004mnw4mievzbowb",
+      "code": "ELE-MAN",
+      "name": "Mantenimiento de equipos",
+      "accountId": "cmxil7t33003xnw4mr2fn04i9",
+      "description": "Servicios técnicos",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.604Z",
+      "account": {
+        "code": "6130",
+        "name": "Mantenimiento y reparaciones"
+      }
+    },
+    {
+      "id": "cmxil7t3d004inw4m14x27q84",
+      "code": "ELE-SAL",
+      "name": "Salarios y prestaciones",
+      "accountId": "cmxil7t31003rnw4mshk1h9t6",
+      "description": "Gastos de personal",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.602Z",
+      "account": {
+        "code": "6100",
+        "name": "Gastos de salarios"
+      }
+    }
+  ],
+  "warehouses": [
+    {
+      "id": "cmxil7t3j004xnw4mptcl9ra0",
+      "code": "ALM-01",
+      "name": "Almacén Central",
+      "location": "Nave 1 · Zona Industrial",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.608Z"
+    },
+    {
+      "id": "cmxil7t3k004ynw4mwev8qhes",
+      "code": "ALM-02",
+      "name": "Almacén de Obra",
+      "location": "Obra Vedado · Área de acopio",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.608Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "cmxil7t3v0050nw4mqcwnnxk0",
+      "code": "ACE-002",
+      "name": "Acero corrugado 1/2\"",
+      "type": "PRODUCT",
+      "category": null,
+      "techSpecs": null,
+      "unit": "QQ",
+      "price": 4800,
+      "cost": 3350,
+      "taxRate": 16,
+      "minStock": 30,
+      "valuation": "FIFO",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.619Z"
+    },
+    {
+      "id": "cmxil7t3x0053nw4mfvr15go1",
+      "code": "BLO-005",
+      "name": "Bloque de hormigón 15 cm",
+      "type": "PRODUCT",
+      "category": null,
+      "techSpecs": null,
+      "unit": "UND",
+      "price": 85,
+      "cost": 52,
+      "taxRate": 16,
+      "minStock": 500,
+      "valuation": "AVERAGE",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.622Z"
+    },
+    {
+      "id": "cmxil7t3y0054nw4m60bi4diu",
+      "code": "CAB-006",
+      "name": "Cable eléctrico 12 AWG",
+      "type": "PRODUCT",
+      "category": null,
+      "techSpecs": null,
+      "unit": "M",
+      "price": 320,
+      "cost": 195,
+      "taxRate": 16,
+      "minStock": 200,
+      "valuation": "AVERAGE",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.622Z"
+    },
+    {
+      "id": "cmxil7t3l004znw4meesvcz1u",
+      "code": "CEM-001",
+      "name": "Cemento gris 50 kg",
+      "type": "PRODUCT",
+      "category": null,
+      "techSpecs": null,
+      "unit": "BOLSA",
+      "price": 1250,
+      "cost": 820,
+      "taxRate": 16,
+      "minStock": 100,
+      "valuation": "AVERAGE",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.609Z"
+    },
+    {
+      "id": "cmxil7t3z0055nw4msrg4fv4w",
+      "code": "MAL-007",
+      "name": "Malla electrosoldada 6 mm",
+      "type": "PRODUCT",
+      "category": null,
+      "techSpecs": null,
+      "unit": "M2",
+      "price": 480,
+      "cost": 310,
+      "taxRate": 16,
+      "minStock": 40,
+      "valuation": "AVERAGE",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.623Z"
+    },
+    {
+      "id": "cmxil7t3w0051nw4m3nsnpci1",
+      "code": "PIN-003",
+      "name": "Pintura acrílica blanca",
+      "type": "PRODUCT",
+      "category": null,
+      "techSpecs": null,
+      "unit": "GAL",
+      "price": 2100,
+      "cost": 1450,
+      "taxRate": 16,
+      "minStock": 20,
+      "valuation": "AVERAGE",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.620Z"
+    },
+    {
+      "id": "cmxil7t3z0056nw4myy9yy4qy",
+      "code": "SRV-008",
+      "name": "Servicio de instalación y montaje",
+      "type": "SERVICE",
+      "category": null,
+      "techSpecs": null,
+      "unit": "SERV",
+      "price": 6000,
+      "cost": 0,
+      "taxRate": 16,
+      "minStock": 0,
+      "valuation": "AVERAGE",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.624Z"
+    },
+    {
+      "id": "cmxil7t400057nw4mscc2eb2z",
+      "code": "SRV-009",
+      "name": "Mantenimiento preventivo",
+      "type": "SERVICE",
+      "category": null,
+      "techSpecs": null,
+      "unit": "SERV",
+      "price": 8000,
+      "cost": 0,
+      "taxRate": 16,
+      "minStock": 0,
+      "valuation": "AVERAGE",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.625Z"
+    },
+    {
+      "id": "cmxil7t3x0052nw4mx6bzbo6d",
+      "code": "TUB-004",
+      "name": "Tubería PVC 4 pulgadas",
+      "type": "PRODUCT",
+      "category": null,
+      "techSpecs": null,
+      "unit": "UND",
+      "price": 950,
+      "cost": 610,
+      "taxRate": 16,
+      "minStock": 40,
+      "valuation": "AVERAGE",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.621Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "cmxil7t8j006lnw4mpb370bt3",
+      "code": "CLI-001",
+      "name": "Comercializadora Caribe S.A.",
+      "taxId": "NIT 910.334.221-5",
+      "email": "compras@caribe.cu",
+      "phone": "+53 7 204 1188",
+      "address": "Avenida 3ra # 220, Miramar, La Habana",
+      "creditLimit": 250000,
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.787Z"
+    },
+    {
+      "id": "cmxil7t8k006mnw4mjz2anrxs",
+      "code": "CLI-002",
+      "name": "Industrias Metálicas del Norte",
+      "taxId": "NIT 920.118.773-1",
+      "email": "suministros@imnor.cu",
+      "phone": "+53 7 862 5540",
+      "address": "Zona Industrial, Santa Clara",
+      "creditLimit": 180000,
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.788Z"
+    },
+    {
+      "id": "cmxil7t8k006nnw4mw6gv133g",
+      "code": "CLI-003",
+      "name": "Servicios Turísticos Malecón",
+      "taxId": "NIT 930.552.901-8",
+      "email": "administracion@stmalecón.cu",
+      "phone": "+53 7 861 2277",
+      "address": "Malecón # 105, Centro Habana",
+      "creditLimit": 150000,
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.789Z"
+    },
+    {
+      "id": "cmxil7t8l006onw4mx9mxwgpg",
+      "code": "CLI-004",
+      "name": "Agropecuaria Valle Verde",
+      "taxId": "NIT 940.781.664-2",
+      "email": "finanzas@valleverde.cu",
+      "phone": "+53 7 684 3320",
+      "address": "Carretera Central km 42, Mayabeque",
+      "creditLimit": 120000,
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.790Z"
+    },
+    {
+      "id": "cmxil7t8m006pnw4mqxorr8vz",
+      "code": "CLI-005",
+      "name": "Constructora Habana Nueva",
+      "taxId": "NIT 950.209.447-0",
+      "email": "compras@habananueva.cu",
+      "phone": "+53 7 643 7712",
+      "address": "Calle 100 # 45-12, Marianao",
+      "creditLimit": 300000,
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.790Z"
+    },
+    {
+      "id": "cmxil7t8n006qnw4mgh54swi7",
+      "code": "CLI-006",
+      "name": "Distribuidora El Trigal",
+      "taxId": "NIT 960.667.502-4",
+      "email": "logistica@eltrigal.cu",
+      "phone": "+53 7 228 9044",
+      "address": "Calzada de Güines # 880, La Habana",
+      "creditLimit": 100000,
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.791Z"
+    }
+  ],
+  "bankAccounts": [
+    {
+      "id": "cmxil7t8o006snw4m9w00nuz4",
+      "code": "CTA-001",
+      "name": "Caja General",
+      "bankName": null,
+      "accountNumber": null,
+      "type": "CASH",
+      "currency": "CUP",
+      "openingBalance": 25000,
+      "currentBalance": 25000,
+      "accountId": "cmxil7t2c0023nw4mtvpinmws",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.792Z",
+      "account": {
+        "code": "1100",
+        "name": "Caja general"
+      }
+    },
+    {
+      "id": "cmxil7t8p006unw4mhmbk224i",
+      "code": "CTA-002",
+      "name": "Banco Metropolitano · Cuenta Corriente",
+      "bankName": "Banco Metropolitano",
+      "accountNumber": "040-215-887-01",
+      "type": "BANK",
+      "currency": "CUP",
+      "openingBalance": 320000,
+      "currentBalance": 320000,
+      "accountId": "cmxil7t2c0025nw4mopdxvjq5",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.793Z",
+      "account": {
+        "code": "1110",
+        "name": "Bancos"
+      }
+    },
+    {
+      "id": "cmxil7t8q006wnw4mrrjcn2x5",
+      "code": "CTA-003",
+      "name": "Banco de Crédito · Cuenta de Ahorro",
+      "bankName": "Banco de Crédito y Comercio",
+      "accountNumber": "020-774-110-36",
+      "type": "BANK",
+      "currency": "CUP",
+      "openingBalance": 80000,
+      "currentBalance": 80000,
+      "accountId": "cmxil7t2c0025nw4mopdxvjq5",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:54.795Z",
+      "account": {
+        "code": "1110",
+        "name": "Bancos"
+      }
+    }
+  ],
+  "employees": [
+    {
+      "id": "cmxil7ub200x7nw4mqenzc3hw",
+      "code": "EMP-2023-00001",
+      "firstName": "Roberto",
+      "lastName": "Valdés",
+      "idNumber": "8501000001",
+      "position": "Gerente General",
+      "department": "Dirección General",
+      "contractType": "PERMANENT",
+      "hireDate": "2023-03-01T15:00:00.000Z",
+      "terminationDate": null,
+      "baseSalary": 18000,
+      "email": "rvaldes@sihgem.cu",
+      "phone": "+53 5 201 7788",
+      "bankName": "Banco Metropolitano",
+      "bankAccount": "9224-5567-1101",
+      "accessRole": null,
+      "accessPermissions": null,
+      "pendingRole": null,
+      "pendingPermissions": null,
+      "pendingApproval": false,
+      "pendingDeletion": false,
+      "pendingDeletionAt": null,
+      "pendingDeletionById": null,
+      "carnetVerifiedAt": null,
+      "costCenterId": "cmxil7t39004cnw4m3cnlrmca",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:56.174Z",
+      "costCenter": {
+        "code": "CC-ADM",
+        "name": "Administración General"
+      },
+      "user": null
+    },
+    {
+      "id": "cmxil7ubd00xanw4mp7t1fhqo",
+      "code": "EMP-2023-00002",
+      "firstName": "Beatriz",
+      "lastName": "Hernández",
+      "idNumber": "8501000002",
+      "position": "Contadora General",
+      "department": "Contabilidad",
+      "contractType": "PERMANENT",
+      "hireDate": "2023-06-12T14:00:00.000Z",
+      "terminationDate": null,
+      "baseSalary": 12000,
+      "email": "bhernandez@sihgem.cu",
+      "phone": "+53 5 204 3311",
+      "bankName": "Banco Metropolitano",
+      "bankAccount": "9224-5567-1102",
+      "accessRole": null,
+      "accessPermissions": null,
+      "pendingRole": null,
+      "pendingPermissions": null,
+      "pendingApproval": false,
+      "pendingDeletion": false,
+      "pendingDeletionAt": null,
+      "pendingDeletionById": null,
+      "carnetVerifiedAt": null,
+      "costCenterId": "cmxil7t39004cnw4m3cnlrmca",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:56.185Z",
+      "costCenter": {
+        "code": "CC-ADM",
+        "name": "Administración General"
+      },
+      "user": null
+    },
+    {
+      "id": "cmxil7ubg00xgnw4mpc9e2lg5",
+      "code": "EMP-2023-00003",
+      "firstName": "Marta",
+      "lastName": "Sánchez",
+      "idNumber": "8501000004",
+      "position": "Jefa de Almacén",
+      "department": "Inventarios",
+      "contractType": "PERMANENT",
+      "hireDate": "2023-09-04T14:00:00.000Z",
+      "terminationDate": null,
+      "baseSalary": 9000,
+      "email": "msanchez@sihgem.cu",
+      "phone": "+53 5 210 9904",
+      "bankName": "Banco Metropolitano",
+      "bankAccount": "9224-5567-1104",
+      "accessRole": null,
+      "accessPermissions": null,
+      "pendingRole": null,
+      "pendingPermissions": null,
+      "pendingApproval": false,
+      "pendingDeletion": false,
+      "pendingDeletionAt": null,
+      "pendingDeletionById": null,
+      "carnetVerifiedAt": null,
+      "costCenterId": "cmxil7t3b004fnw4mkg5m7zeh",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:56.189Z",
+      "costCenter": {
+        "code": "CC-LOG",
+        "name": "Logística y Transporte"
+      },
+      "user": null
+    },
+    {
+      "id": "cmxil7ubk00xmnw4m5ib925pm",
+      "code": "EMP-2023-00004",
+      "firstName": "Lissette",
+      "lastName": "Morales",
+      "idNumber": "8501000006",
+      "position": "Especialista de Recursos Humanos",
+      "department": "Recursos Humanos",
+      "contractType": "PERMANENT",
+      "hireDate": "2023-11-06T15:00:00.000Z",
+      "terminationDate": null,
+      "baseSalary": 9000,
+      "email": "lmorales@sihgem.cu",
+      "phone": "+53 5 216 7743",
+      "bankName": "Banco Metropolitano",
+      "bankAccount": "9224-5567-1106",
+      "accessRole": null,
+      "accessPermissions": null,
+      "pendingRole": null,
+      "pendingPermissions": null,
+      "pendingApproval": false,
+      "pendingDeletion": false,
+      "pendingDeletionAt": null,
+      "pendingDeletionById": null,
+      "carnetVerifiedAt": null,
+      "costCenterId": "cmxil7t39004cnw4m3cnlrmca",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:56.192Z",
+      "costCenter": {
+        "code": "CC-ADM",
+        "name": "Administración General"
+      },
+      "user": null
+    },
+    {
+      "id": "cmxil7ubf00xdnw4mqiymqs4e",
+      "code": "EMP-2024-00001",
+      "firstName": "Osvaldo",
+      "lastName": "Ramírez",
+      "idNumber": "8501000003",
+      "position": "Especialista de Finanzas",
+      "department": "Finanzas",
+      "contractType": "PERMANENT",
+      "hireDate": "2024-01-15T15:00:00.000Z",
+      "terminationDate": null,
+      "baseSalary": 10000,
+      "email": "oramirez@sihgem.cu",
+      "phone": "+53 5 208 4420",
+      "bankName": "Banco Metropolitano",
+      "bankAccount": "9224-5567-1103",
+      "accessRole": null,
+      "accessPermissions": null,
+      "pendingRole": null,
+      "pendingPermissions": null,
+      "pendingApproval": false,
+      "pendingDeletion": false,
+      "pendingDeletionAt": null,
+      "pendingDeletionById": null,
+      "carnetVerifiedAt": null,
+      "costCenterId": "cmxil7t39004cnw4m3cnlrmca",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:56.187Z",
+      "costCenter": {
+        "code": "CC-ADM",
+        "name": "Administración General"
+      },
+      "user": null
+    },
+    {
+      "id": "cmxil7ubi00xjnw4m5xhw27a1",
+      "code": "EMP-2024-00002",
+      "firstName": "Yoel",
+      "lastName": "Martínez",
+      "idNumber": "8501000005",
+      "position": "Especialista de Ventas",
+      "department": "Facturación",
+      "contractType": "PERMANENT",
+      "hireDate": "2024-02-20T15:00:00.000Z",
+      "terminationDate": null,
+      "baseSalary": 8500,
+      "email": "ymartinez@sihgem.cu",
+      "phone": "+53 5 213 5521",
+      "bankName": "Banco Metropolitano",
+      "bankAccount": "9224-5567-1105",
+      "accessRole": null,
+      "accessPermissions": null,
+      "pendingRole": null,
+      "pendingPermissions": null,
+      "pendingApproval": false,
+      "pendingDeletion": false,
+      "pendingDeletionAt": null,
+      "pendingDeletionById": null,
+      "carnetVerifiedAt": null,
+      "costCenterId": "cmxil7t3a004dnw4mfw7qq4yw",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:56.190Z",
+      "costCenter": {
+        "code": "CC-VEN",
+        "name": "Ventas y Comercialización"
+      },
+      "user": null
+    },
+    {
+      "id": "cmxil7ubl00xpnw4mf88myhrk",
+      "code": "EMP-2024-00003",
+      "firstName": "Alejandro",
+      "lastName": "Cruz",
+      "idNumber": "8501000007",
+      "position": "Especialista de Energía",
+      "department": "Gestión Energética",
+      "contractType": "PERMANENT",
+      "hireDate": "2024-04-08T00:00:00.000Z",
+      "terminationDate": null,
+      "baseSalary": 9500,
+      "email": "acruz@sihgem.cu",
+      "phone": "+53 5 219 8832",
+      "bankName": "Metropolitano",
+      "bankAccount": "9224-5567-1107",
+      "accessRole": "Especialista de Energía",
+      "accessPermissions": [
+        "dashboard.view",
+        "energy.view",
+        "energy.create",
+        "energy.manage",
+        "reports.view",
+        "reports.export"
+      ],
+      "pendingRole": null,
+      "pendingPermissions": null,
+      "pendingApproval": false,
+      "pendingDeletion": false,
+      "pendingDeletionAt": null,
+      "pendingDeletionById": null,
+      "carnetVerifiedAt": "2026-12-11T06:22:48.535Z",
+      "costCenterId": "cmxil7t3a004enw4md195n09u",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:56.193Z",
+      "costCenter": {
+        "code": "CC-PRO",
+        "name": "Producción y Servicios"
+      },
+      "user": {
+        "id": "cmxillrii0030hp9epu3s8m9w",
+        "username": "Alejandro",
+        "credentialsSet": true
+      }
+    },
+    {
+      "id": "cmxil7ubn00xsnw4ms95rsnsw",
+      "code": "EMP-2024-00004",
+      "firstName": "Pedro",
+      "lastName": "Sánchez",
+      "idNumber": "8501000008",
+      "position": "Técnico de Mantenimiento",
+      "department": "Servicios Técnicos",
+      "contractType": "PERMANENT",
+      "hireDate": "2024-07-01T14:00:00.000Z",
+      "terminationDate": null,
+      "baseSalary": 7000,
+      "email": "psanchez@sihgem.cu",
+      "phone": "+53 5 222 4409",
+      "bankName": "Banco Metropolitano",
+      "bankAccount": "9224-5567-1108",
+      "accessRole": null,
+      "accessPermissions": null,
+      "pendingRole": null,
+      "pendingPermissions": null,
+      "pendingApproval": false,
+      "pendingDeletion": false,
+      "pendingDeletionAt": null,
+      "pendingDeletionById": null,
+      "carnetVerifiedAt": null,
+      "costCenterId": "cmxil7t3c004gnw4m4lcivphu",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:56.195Z",
+      "costCenter": {
+        "code": "CC-SER",
+        "name": "Servicios Técnicos"
+      },
+      "user": null
+    }
+  ],
+  "energyEquipment": [
+    {
+      "id": "cmxil7um701bwnw4m5agwt05e",
+      "code": "EQP-001",
+      "name": "Medidor eléctrico principal",
+      "type": "ELECTRICITY",
+      "area": "Producción",
+      "unit": "kWh",
+      "ratedConsumption": 1500,
+      "active": true
+    },
+    {
+      "id": "cmxil7um801bxnw4mbeu48f24",
+      "code": "EQP-002",
+      "name": "Medidor de agua central",
+      "type": "WATER",
+      "area": "Administración",
+      "unit": "m3",
+      "ratedConsumption": 80,
+      "active": true
+    },
+    {
+      "id": "cmxil7um801bynw4mn4f9oqwm",
+      "code": "EQP-003",
+      "name": "Caldera de vapor",
+      "type": "GAS",
+      "area": "Producción",
+      "unit": "m3",
+      "ratedConsumption": 400,
+      "active": true
+    },
+    {
+      "id": "cmxil7um901bznw4m6au3m1fc",
+      "code": "EQP-004",
+      "name": "Grupo electrógeno de respaldo",
+      "type": "FUEL",
+      "area": "Producción",
+      "unit": "L",
+      "ratedConsumption": 120,
+      "active": true
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "cmxil7ust01m9nw4moqrs3kgw",
+      "code": "VEH-001",
+      "plate": "C-102-345",
+      "brand": "Isuzu",
+      "model": "NPR",
+      "fuelType": "DIESEL",
+      "tankCapacity": 120,
+      "referenceConsumption": 28,
+      "costCenterId": "cmxil7t3b004fnw4mkg5m7zeh",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:56.814Z",
+      "costCenter": {
+        "code": "CC-LOG",
+        "name": "Logística y Transporte"
+      }
+    },
+    {
+      "id": "cmxil7usu01mbnw4mxv4kgi3z",
+      "code": "VEH-002",
+      "plate": "C-204-678",
+      "brand": "Renault",
+      "model": "Kangoo",
+      "fuelType": "GASOLINE",
+      "tankCapacity": 55,
+      "referenceConsumption": 12,
+      "costCenterId": "cmxil7t3b004fnw4mkg5m7zeh",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:56.815Z",
+      "costCenter": {
+        "code": "CC-LOG",
+        "name": "Logística y Transporte"
+      }
+    },
+    {
+      "id": "cmxil7usv01mdnw4mrqx03r7z",
+      "code": "VEH-003",
+      "plate": "C-305-901",
+      "brand": "Lada",
+      "model": "Vesta",
+      "fuelType": "GASOLINE",
+      "tankCapacity": 50,
+      "referenceConsumption": 9,
+      "costCenterId": "cmxil7t39004cnw4m3cnlrmca",
+      "active": true,
+      "createdAt": "2026-12-11T06:10:56.816Z",
+      "costCenter": {
+        "code": "CC-ADM",
+        "name": "Administración General"
+      }
+    }
+  ],
+  "roles": [
+    {
+      "id": "cmxil7sdw0016nw4moo91mxwx",
+      "code": "ADMIN",
+      "name": "Administrador del Sistema",
+      "description": "Acceso total a todos los módulos y a la configuración de seguridad.",
+      "department": "Dirección General",
+      "isSystem": true,
+      "createdAt": "2026-12-11T06:10:53.684Z",
+      "updatedAt": "2026-12-11T06:10:53.684Z",
+      "permissions": [
+        "dashboard.view",
+        "security.view",
+        "security.create",
+        "security.update",
+        "security.delete",
+        "security.roles",
+        "audit.view",
+        "config.view",
+        "config.manage",
+        "accounting.view",
+        "accounting.create",
+        "accounting.post",
+        "billing.view",
+        "billing.create",
+        "billing.update",
+        "finance.view",
+        "finance.create",
+        "finance.update",
+        "inventory.view",
+        "inventory.create",
+        "inventory.update",
+        "assets.view",
+        "assets.create",
+        "assets.manage",
+        "payroll.view",
+        "payroll.create",
+        "payroll.process",
+        "payroll.salary",
+        "payroll.approve",
+        "budgets.view",
+        "budgets.create",
+        "budgets.approve",
+        "costs.view",
+        "costs.create",
+        "costs.post",
+        "energy.view",
+        "energy.create",
+        "energy.manage",
+        "reports.view",
+        "reports.export",
+        "backups.create",
+        "backups.restore"
+      ]
+    },
+    {
+      "id": "cmxil7she001enw4m2m43h0nm",
+      "code": "AUDITOR",
+      "name": "Auditor Interno",
+      "description": "Consulta transversal de todos los módulos y de la bitácora.",
+      "department": "Auditoría",
+      "isSystem": false,
+      "createdAt": "2026-12-11T06:10:53.810Z",
+      "updatedAt": "2026-12-11T06:10:53.810Z",
+      "permissions": [
+        "dashboard.view",
+        "audit.view",
+        "security.view",
+        "config.view",
+        "accounting.view",
+        "billing.view",
+        "finance.view",
+        "inventory.view",
+        "assets.view",
+        "payroll.view",
+        "budgets.view",
+        "costs.view",
+        "energy.view",
+        "reports.view",
+        "reports.export",
+        "backups.create"
+      ]
+    },
+    {
+      "id": "cmxil7sgz0017nw4m4yw73wzl",
+      "code": "CONTADOR",
+      "name": "Contador General",
+      "description": "Contabilidad general, estados financieros y consulta de documentos.",
+      "department": "Contabilidad",
+      "isSystem": false,
+      "createdAt": "2026-12-11T06:10:53.795Z",
+      "updatedAt": "2026-12-11T06:10:53.795Z",
+      "permissions": [
+        "dashboard.view",
+        "accounting.view",
+        "accounting.create",
+        "accounting.post",
+        "config.view",
+        "billing.view",
+        "finance.view",
+        "payroll.view",
+        "payroll.salary",
+        "reports.view",
+        "reports.export"
+      ]
+    },
+    {
+      "id": "cmxil7sha001dnw4mtpqd3vpn",
+      "code": "ENERGIA",
+      "name": "Especialista de Energía",
+      "description": "Consumos energéticos, equipos, combustible y hojas de ruta.",
+      "department": "Gestión Energética",
+      "isSystem": false,
+      "createdAt": "2026-12-11T06:10:53.807Z",
+      "updatedAt": "2026-12-11T06:10:53.807Z",
+      "permissions": [
+        "dashboard.view",
+        "energy.view",
+        "energy.create",
+        "energy.manage",
+        "reports.view",
+        "reports.export"
+      ]
+    },
+    {
+      "id": "cmxil7sh5001anw4m1675ztu2",
+      "code": "FACTURACION",
+      "name": "Especialista de Facturación",
+      "description": "Clientes, facturas, notas de crédito y débito.",
+      "department": "Facturación",
+      "isSystem": false,
+      "createdAt": "2026-12-11T06:10:53.802Z",
+      "updatedAt": "2026-12-11T06:10:53.802Z",
+      "permissions": [
+        "dashboard.view",
+        "billing.view",
+        "billing.create",
+        "billing.update",
+        "finance.view",
+        "inventory.view",
+        "reports.view",
+        "reports.export"
+      ]
+    },
+    {
+      "id": "cmxil7sh10018nw4m5154p34h",
+      "code": "FINANZAS",
+      "name": "Especialista de Finanzas",
+      "description": "Caja, banco, cobros, pagos, créditos y conciliación bancaria.",
+      "department": "Finanzas",
+      "isSystem": false,
+      "createdAt": "2026-12-11T06:10:53.797Z",
+      "updatedAt": "2026-12-11T06:10:53.797Z",
+      "permissions": [
+        "dashboard.view",
+        "finance.view",
+        "finance.create",
+        "finance.update",
+        "billing.view",
+        "config.view",
+        "reports.view",
+        "reports.export"
+      ]
+    },
+    {
+      "id": "cmxil7sh30019nw4mg90v62wx",
+      "code": "INVENTARIO",
+      "name": "Jefe de Inventarios",
+      "description": "Almacenes, productos, movimientos y valoración de existencias.",
+      "department": "Inventarios",
+      "isSystem": false,
+      "createdAt": "2026-12-11T06:10:53.799Z",
+      "updatedAt": "2026-12-11T06:10:53.799Z",
+      "permissions": [
+        "dashboard.view",
+        "inventory.view",
+        "inventory.create",
+        "inventory.update",
+        "billing.view",
+        "reports.view",
+        "reports.export"
+      ]
+    },
+    {
+      "id": "cmxil7sh8001cnw4mm6fbpt0e",
+      "code": "PRESUPUESTO",
+      "name": "Especialista de Presupuestos",
+      "description": "Formulación, aprobación y control de ejecución presupuestaria.",
+      "department": "Presupuestos",
+      "isSystem": false,
+      "createdAt": "2026-12-11T06:10:53.805Z",
+      "updatedAt": "2026-12-11T06:10:53.805Z",
+      "permissions": [
+        "dashboard.view",
+        "budgets.view",
+        "budgets.create",
+        "budgets.approve",
+        "costs.view",
+        "reports.view",
+        "reports.export"
+      ]
+    },
+    {
+      "id": "cmxil7sh7001bnw4mdl5vq0ez",
+      "code": "RRHH",
+      "name": "Especialista de Recursos Humanos",
+      "description": "Empleados, cálculo y pago de nóminas.",
+      "department": "Recursos Humanos",
+      "isSystem": false,
+      "createdAt": "2026-12-11T06:10:53.803Z",
+      "updatedAt": "2026-12-11T06:10:53.803Z",
+      "permissions": [
+        "dashboard.view",
+        "payroll.view",
+        "payroll.create",
+        "payroll.process",
+        "reports.view",
+        "reports.export"
+      ]
+    }
+  ],
+  "permissions": [
+    {
+      "id": "cmxil7sd9000bnw4mgl4s3tlh",
+      "code": "accounting.post",
+      "module": "accounting",
+      "action": "post",
+      "name": "Contabilizar y reversar asientos",
+      "description": "Contabilizar y reversar asientos"
+    },
+    {
+      "id": "cmxil7sd80009nw4meiy1wk5i",
+      "code": "accounting.view",
+      "module": "accounting",
+      "action": "view",
+      "name": "Ver asientos y estados contables",
+      "description": "Ver asientos y estados contables"
+    },
+    {
+      "id": "cmxil7sd8000anw4me7ydd78l",
+      "code": "accounting.create",
+      "module": "accounting",
+      "action": "create",
+      "name": "Crear asientos contables",
+      "description": "Crear asientos contables"
+    },
+    {
+      "id": "cmxil7sdf000lnw4m7gkm1ad2",
+      "code": "assets.view",
+      "module": "assets",
+      "action": "view",
+      "name": "Ver activos fijos y depreciaciones",
+      "description": "Ver activos fijos y depreciaciones"
+    },
+    {
+      "id": "cmxil7sdh000mnw4mrxl4fx98",
+      "code": "assets.create",
+      "module": "assets",
+      "action": "create",
+      "name": "Registrar activos fijos",
+      "description": "Registrar activos fijos"
+    },
+    {
+      "id": "cmxil7sdi000nnw4m4s0uuh1u",
+      "code": "assets.manage",
+      "module": "assets",
+      "action": "manage",
+      "name": "Depreciar y dar de baja activos",
+      "description": "Depreciar y dar de baja activos"
+    },
+    {
+      "id": "cmxil7sd60006nw4m65tqku0n",
+      "code": "audit.view",
+      "module": "audit",
+      "action": "view",
+      "name": "Consultar la bitácora de auditoría",
+      "description": "Consultar la bitácora de auditoría"
+    },
+    {
+      "id": "cmxil7sdv0015nw4mfgk6n83e",
+      "code": "backups.restore",
+      "module": "backups",
+      "action": "restore",
+      "name": "Restaurar copias de seguridad",
+      "description": "Restaurar copias de seguridad"
+    },
+    {
+      "id": "cmxil7sdt0014nw4m7aonfiy5",
+      "code": "backups.create",
+      "module": "backups",
+      "action": "create",
+      "name": "Generar copias de seguridad",
+      "description": "Generar copias de seguridad"
+    },
+    {
+      "id": "cmxil7sda000enw4mlg5fs21e",
+      "code": "billing.update",
+      "module": "billing",
+      "action": "update",
+      "name": "Editar, emitir y anular documentos",
+      "description": "Editar, emitir y anular documentos"
+    },
+    {
+      "id": "cmxil7sd9000cnw4m26k9vq1f",
+      "code": "billing.view",
+      "module": "billing",
+      "action": "view",
+      "name": "Ver clientes, facturas y notas",
+      "description": "Ver clientes, facturas y notas"
+    },
+    {
+      "id": "cmxil7sda000dnw4m8v5poue7",
+      "code": "billing.create",
+      "module": "billing",
+      "action": "create",
+      "name": "Crear facturas, clientes y notas",
+      "description": "Crear facturas, clientes y notas"
+    },
+    {
+      "id": "cmxil7sdm000tnw4mqa1anvmg",
+      "code": "budgets.view",
+      "module": "budgets",
+      "action": "view",
+      "name": "Ver presupuestos y su ejecución",
+      "description": "Ver presupuestos y su ejecución"
+    },
+    {
+      "id": "cmxil7sdn000unw4m8m4pd36k",
+      "code": "budgets.create",
+      "module": "budgets",
+      "action": "create",
+      "name": "Crear y editar presupuestos",
+      "description": "Crear y editar presupuestos"
+    },
+    {
+      "id": "cmxil7sdo000vnw4meg4cudtb",
+      "code": "budgets.approve",
+      "module": "budgets",
+      "action": "approve",
+      "name": "Aprobar o cerrar presupuestos",
+      "description": "Aprobar o cerrar presupuestos"
+    },
+    {
+      "id": "cmxil7sd70007nw4mba9sk7ey",
+      "code": "config.view",
+      "module": "config",
+      "action": "view",
+      "name": "Ver la configuración y los maestros",
+      "description": "Ver la configuración y los maestros"
+    },
+    {
+      "id": "cmxil7sd70008nw4m69z5i7v1",
+      "code": "config.manage",
+      "module": "config",
+      "action": "manage",
+      "name": "Administrar configuración y maestros",
+      "description": "Administrar configuración y maestros"
+    },
+    {
+      "id": "cmxil7sdo000wnw4m312mj3lq",
+      "code": "costs.view",
+      "module": "costs",
+      "action": "view",
+      "name": "Ver costos y distribuciones",
+      "description": "Ver costos y distribuciones"
+    },
+    {
+      "id": "cmxil7sdp000xnw4mqiygs1vm",
+      "code": "costs.create",
+      "module": "costs",
+      "action": "create",
+      "name": "Registrar costos y distribuciones",
+      "description": "Registrar costos y distribuciones"
+    },
+    {
+      "id": "cmxil7sdq000ynw4mrrspfkgn",
+      "code": "costs.post",
+      "module": "costs",
+      "action": "post",
+      "name": "Contabilizar costos",
+      "description": "Contabilizar costos"
+    },
+    {
+      "id": "cmxil7scn0000nw4m7l128lx7",
+      "code": "dashboard.view",
+      "module": "dashboard",
+      "action": "view",
+      "name": "Ver panel de control",
+      "description": "Ver panel de control"
+    },
+    {
+      "id": "cmxil7sdq000znw4mkiayhqvf",
+      "code": "energy.view",
+      "module": "energy",
+      "action": "view",
+      "name": "Ver consumos, vehículos y alertas",
+      "description": "Ver consumos, vehículos y alertas"
+    },
+    {
+      "id": "cmxil7sdr0010nw4m7fa4z9x0",
+      "code": "energy.create",
+      "module": "energy",
+      "action": "create",
+      "name": "Registrar consumos y hojas de ruta",
+      "description": "Registrar consumos y hojas de ruta"
+    },
+    {
+      "id": "cmxil7sds0011nw4mjasv05fy",
+      "code": "energy.manage",
+      "module": "energy",
+      "action": "manage",
+      "name": "Administrar equipos y vehículos",
+      "description": "Administrar equipos y vehículos"
+    },
+    {
+      "id": "cmxil7sdc000hnw4m0stm5d3o",
+      "code": "finance.update",
+      "module": "finance",
+      "action": "update",
+      "name": "Conciliar y anular movimientos",
+      "description": "Conciliar y anular movimientos"
+    },
+    {
+      "id": "cmxil7sdb000fnw4m389dwqg9",
+      "code": "finance.view",
+      "module": "finance",
+      "action": "view",
+      "name": "Ver caja, banco, cobros y pagos",
+      "description": "Ver caja, banco, cobros y pagos"
+    },
+    {
+      "id": "cmxil7sdb000gnw4mbe4p7gga",
+      "code": "finance.create",
+      "module": "finance",
+      "action": "create",
+      "name": "Registrar cobros, pagos y créditos",
+      "description": "Registrar cobros, pagos y créditos"
+    },
+    {
+      "id": "cmxil7sdc000inw4mciedyq63",
+      "code": "inventory.view",
+      "module": "inventory",
+      "action": "view",
+      "name": "Ver almacenes, productos y existencias",
+      "description": "Ver almacenes, productos y existencias"
+    },
+    {
+      "id": "cmxil7sdd000jnw4mhay9drqh",
+      "code": "inventory.create",
+      "module": "inventory",
+      "action": "create",
+      "name": "Crear almacenes, productos y entradas",
+      "description": "Crear almacenes, productos y entradas"
+    },
+    {
+      "id": "cmxil7sde000knw4mzbwr38mz",
+      "code": "inventory.update",
+      "module": "inventory",
+      "action": "update",
+      "name": "Editar maestros y ajustar inventarios",
+      "description": "Editar maestros y ajustar inventarios"
+    },
+    {
+      "id": "cmxil7sdk000pnw4mzmmju4pk",
+      "code": "payroll.create",
+      "module": "payroll",
+      "action": "create",
+      "name": "Gestionar empleados y períodos",
+      "description": "Gestionar empleados y períodos"
+    },
+    {
+      "id": "cmxil7sdl000qnw4msq38vwux",
+      "code": "payroll.process",
+      "module": "payroll",
+      "action": "process",
+      "name": "Calcular, contabilizar y pagar nóminas",
+      "description": "Calcular, contabilizar y pagar nóminas"
+    },
+    {
+      "id": "cmxil7sdj000onw4m26mtri8a",
+      "code": "payroll.view",
+      "module": "payroll",
+      "action": "view",
+      "name": "Ver empleados y nóminas",
+      "description": "Ver empleados y nóminas"
+    },
+    {
+      "id": "cmxil7sdl000rnw4m2na8okq0",
+      "code": "payroll.salary",
+      "module": "payroll",
+      "action": "salary",
+      "name": "Ver salarios y períodos de nómina",
+      "description": "Ver salarios y períodos de nómina"
+    },
+    {
+      "id": "cmxil7sdm000snw4mub69fg75",
+      "code": "payroll.approve",
+      "module": "payroll",
+      "action": "approve",
+      "name": "Confirmar roles y permisos de trabajadores",
+      "description": "Confirmar roles y permisos de trabajadores"
+    },
+    {
+      "id": "cmxil7sdt0013nw4mm1459ora",
+      "code": "reports.export",
+      "module": "reports",
+      "action": "export",
+      "name": "Exportar reportes a Excel y PDF",
+      "description": "Exportar reportes a Excel y PDF"
+    },
+    {
+      "id": "cmxil7sds0012nw4max4qiw3j",
+      "code": "reports.view",
+      "module": "reports",
+      "action": "view",
+      "name": "Consultar reportes",
+      "description": "Consultar reportes"
+    },
+    {
+      "id": "cmxil7sd30001nw4m75bsdtrr",
+      "code": "security.view",
+      "module": "security",
+      "action": "view",
+      "name": "Ver usuarios, roles y auditoría",
+      "description": "Ver usuarios, roles y auditoría"
+    },
+    {
+      "id": "cmxil7sd30002nw4mtlhmha9j",
+      "code": "security.create",
+      "module": "security",
+      "action": "create",
+      "name": "Crear usuarios y roles",
+      "description": "Crear usuarios y roles"
+    },
+    {
+      "id": "cmxil7sd40003nw4m8lbrchx1",
+      "code": "security.update",
+      "module": "security",
+      "action": "update",
+      "name": "Editar usuarios y roles",
+      "description": "Editar usuarios y roles"
+    },
+    {
+      "id": "cmxil7sd50004nw4m89yw7zb3",
+      "code": "security.delete",
+      "module": "security",
+      "action": "delete",
+      "name": "Desactivar usuarios y eliminar roles",
+      "description": "Desactivar usuarios y eliminar roles"
+    },
+    {
+      "id": "cmxil7sd50005nw4mpe9anowv",
+      "code": "security.roles",
+      "module": "security",
+      "action": "roles",
+      "name": "Administrar roles y permisos",
+      "description": "Administrar roles y permisos"
+    }
+  ],
+  "users": [
+    {
+      "id": "cmxil7sjg001gnw4mr995xxef",
+      "username": "Administrador",
+      "email": "admin@sihgem.cu",
+      "fullName": "Administrador del Sistema",
+      "roleId": "cmxil7sdw0016nw4moo91mxwx",
+      "role": {
+        "id": "cmxil7sdw0016nw4moo91mxwx",
+        "code": "ADMIN",
+        "name": "Administrador del Sistema",
+        "department": "Dirección General"
+      },
+      "department": "Dirección General",
+      "phone": null,
+      "idNumber": "10101010101",
+      "active": true,
+      "employeeId": null,
+      "credentialsSet": true,
+      "lastLoginAt": "2026-12-11T06:54:46.812Z"
+    },
+    {
+      "id": "cmxillrii0030hp9epu3s8m9w",
+      "username": "Alejandro",
+      "email": null,
+      "fullName": "Alejandro Cruz",
+      "roleId": "cmxil7sha001dnw4mtpqd3vpn",
+      "role": {
+        "id": "cmxil7sha001dnw4mtpqd3vpn",
+        "code": "ENERGIA",
+        "name": "Especialista de Energía",
+        "department": "Gestión Energética"
+      },
+      "department": "Gestión Energética",
+      "phone": null,
+      "idNumber": "8501000007",
+      "active": true,
+      "employeeId": "cmxil7ubl00xpnw4mf88myhrk",
+      "credentialsSet": true,
+      "lastLoginAt": "2026-12-11T06:25:51.203Z"
+    },
+    {
+      "id": "cmxil7t15001wnw4mxflskvjx",
+      "username": "auditor",
+      "email": "auditoria@sihgem.cu",
+      "fullName": "Silvia Margarita León",
+      "roleId": "cmxil7she001enw4m2m43h0nm",
+      "role": {
+        "id": "cmxil7she001enw4m2m43h0nm",
+        "code": "AUDITOR",
+        "name": "Auditor Interno",
+        "department": "Auditoría"
+      },
+      "department": "Auditoría",
+      "phone": null,
+      "idNumber": "90909090909",
+      "active": true,
+      "employeeId": null,
+      "credentialsSet": true,
+      "lastLoginAt": null
+    },
+    {
+      "id": "cmxil7snh001inw4m15bqwy0i",
+      "username": "contador",
+      "email": "contabilidad@sihgem.cu",
+      "fullName": "Ana María Rodríguez",
+      "roleId": "cmxil7sgz0017nw4m4yw73wzl",
+      "role": {
+        "id": "cmxil7sgz0017nw4m4yw73wzl",
+        "code": "CONTADOR",
+        "name": "Contador General",
+        "department": "Contabilidad"
+      },
+      "department": "Contabilidad",
+      "phone": null,
+      "idNumber": "20202020202",
+      "active": true,
+      "employeeId": null,
+      "credentialsSet": true,
+      "lastLoginAt": "2026-12-11T16:49:11.594Z"
+    },
+    {
+      "id": "cmxil7sz8001unw4mr4nxdq5q",
+      "username": "energia",
+      "email": "energia@sihgem.cu",
+      "fullName": "Dariel Suárez",
+      "roleId": "cmxil7sha001dnw4mtpqd3vpn",
+      "role": {
+        "id": "cmxil7sha001dnw4mtpqd3vpn",
+        "code": "ENERGIA",
+        "name": "Especialista de Energía",
+        "department": "Gestión Energética"
+      },
+      "department": "Gestión Energética",
+      "phone": null,
+      "idNumber": "80808080808",
+      "active": true,
+      "employeeId": null,
+      "credentialsSet": true,
+      "lastLoginAt": null
+    },
+    {
+      "id": "cmxil7sth001onw4msqm2xiw6",
+      "username": "facturacion",
+      "email": "facturacion@sihgem.cu",
+      "fullName": "María Elena Torres",
+      "roleId": "cmxil7sh5001anw4m1675ztu2",
+      "role": {
+        "id": "cmxil7sh5001anw4m1675ztu2",
+        "code": "FACTURACION",
+        "name": "Especialista de Facturación",
+        "department": "Facturación"
+      },
+      "department": "Facturación",
+      "phone": null,
+      "idNumber": "50505050505",
+      "active": true,
+      "employeeId": null,
+      "credentialsSet": true,
+      "lastLoginAt": null
+    },
+    {
+      "id": "cmxil7spo001knw4mie57lvu9",
+      "username": "finanzas",
+      "email": "finanzas@sihgem.cu",
+      "fullName": "Carlos Manuel Pérez",
+      "roleId": "cmxil7sh10018nw4m5154p34h",
+      "role": {
+        "id": "cmxil7sh10018nw4m5154p34h",
+        "code": "FINANZAS",
+        "name": "Especialista de Finanzas",
+        "department": "Finanzas"
+      },
+      "department": "Finanzas",
+      "phone": null,
+      "idNumber": "30303030303",
+      "active": true,
+      "employeeId": null,
+      "credentialsSet": true,
+      "lastLoginAt": null
+    },
+    {
+      "id": "cmxil7srl001mnw4m31pp1mql",
+      "username": "inventario",
+      "email": "inventario@sihgem.cu",
+      "fullName": "Luis Alberto Gómez",
+      "roleId": "cmxil7sh30019nw4mg90v62wx",
+      "role": {
+        "id": "cmxil7sh30019nw4mg90v62wx",
+        "code": "INVENTARIO",
+        "name": "Jefe de Inventarios",
+        "department": "Inventarios"
+      },
+      "department": "Inventarios",
+      "phone": null,
+      "idNumber": "40404040404",
+      "active": true,
+      "employeeId": null,
+      "credentialsSet": true,
+      "lastLoginAt": null
+    },
+    {
+      "id": "cmxil7sxc001snw4mpt3mknoz",
+      "username": "presupuesto",
+      "email": "presupuestos@sihgem.cu",
+      "fullName": "Jorge Luis Fernández",
+      "roleId": "cmxil7sh8001cnw4mm6fbpt0e",
+      "role": {
+        "id": "cmxil7sh8001cnw4mm6fbpt0e",
+        "code": "PRESUPUESTO",
+        "name": "Especialista de Presupuestos",
+        "department": "Presupuestos"
+      },
+      "department": "Presupuestos",
+      "phone": null,
+      "idNumber": "70707070707",
+      "active": true,
+      "employeeId": null,
+      "credentialsSet": true,
+      "lastLoginAt": null
+    },
+    {
+      "id": "cmxil7svf001qnw4mpw24v3ie",
+      "username": "rrhh",
+      "email": "rrhh@sihgem.cu",
+      "fullName": "Yanet Castillo",
+      "roleId": "cmxil7sh7001bnw4mdl5vq0ez",
+      "role": {
+        "id": "cmxil7sh7001bnw4mdl5vq0ez",
+        "code": "RRHH",
+        "name": "Especialista de Recursos Humanos",
+        "department": "Recursos Humanos"
+      },
+      "department": "Recursos Humanos",
+      "phone": null,
+      "idNumber": "60606060606",
+      "active": true,
+      "employeeId": null,
+      "credentialsSet": true,
+      "lastLoginAt": "2026-12-11T06:18:24.156Z"
+    }
+  ],
+  "payrollSettings": {
+    "id": "main",
+    "taxRate": 5,
+    "socialSecurityRate": 5,
+    "overtimeHourRate": 1.5,
+    "updatedAt": "2026-12-11T06:10:56.196Z"
+  }
+}

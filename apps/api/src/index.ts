@@ -2,6 +2,7 @@ import { createApp } from './app';
 import { env } from './config/env';
 import { prisma } from './lib/prisma';
 import { startBackupScheduler } from './services/backup.service';
+import { startMaintenanceScheduler } from './services/maintenance.service';
 import os from 'os';
 
 const app = createApp();
@@ -28,6 +29,7 @@ const server = app.listen(env.PORT, env.HOST, () => {
   }
   console.log('');
   startBackupScheduler();
+  startMaintenanceScheduler();
 });
 
 const shutdown = async (signal: string) => {

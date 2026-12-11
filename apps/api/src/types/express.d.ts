@@ -19,6 +19,10 @@ export interface AuthUser {
   idNumber: string | null;
   employeeId: string | null;
   credentialsSet: boolean;
+  /** El usuario debe cambiar su contraseña antes de usar el sistema. */
+  mustChangePassword: boolean;
+  /** El usuario aún no ha visto el tour guiado por los módulos. */
+  tourPending: boolean;
   readOnly: boolean;
   onboarding: OnboardingState | null;
   role: {

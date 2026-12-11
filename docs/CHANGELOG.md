@@ -24,3 +24,7 @@ La cantidad de cambios se refleja en la versión del login:
 | 15 | Banco desplegable y flujo de aprobación de roles y permisos de trabajadores. |
 | 16 | Versión dinámica en el pie del login. |
 | 17 | Primer acceso por carnet, modo pendiente en blanco y negro, creación de credenciales, activación con contrato permanente y bajas confirmadas por RRHH. |
+| 18 | Rebrand completo a SiHGEM en código, interfaz, base de datos, respaldos y documentación. |
+| 19 | Mantenimiento automático: reinicio de la actividad cada 2 meses y formateo del sitio a los 366 días conservando usuarios, credenciales y configuración base. |
+| 20 | Demostración pública para GitHub Pages: API emulada en el navegador con persistencia local, arranque limpio y datos solo de configuración y catálogos. |
+| 21 | Instalador web para MySQL/MariaDB (XAMPP/phpMyAdmin) con selección de módulos, datos de la entidad y administrador; cambio obligatorio de contraseña y tour guiado por módulos. |

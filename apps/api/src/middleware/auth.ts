@@ -46,6 +46,8 @@ export const loadAuthUser = async (userId: string): Promise<AuthUser | null> => 
     idNumber: user.idNumber,
     employeeId: user.employeeId,
     credentialsSet: user.credentialsSet,
+    mustChangePassword: user.mustChangePassword,
+    tourPending: user.tourPending,
     readOnly: !fullyActive,
     onboarding: employee
       ? {

@@ -1,3 +1,5 @@
+import { handle as demoHandle } from './demo/mock';
+
 export const TOKEN_KEY = 'sihgem.token';
 
 export class ApiError extends Error {
@@ -15,6 +17,14 @@ export class ApiError extends Error {
 // En local se usa el proxy de Vite (`/api`). En GitHub Pages se configura
 // VITE_API_URL apuntando a una API pública (por ejemplo https://mi-api.com/api).
 export const API_BASE = (import.meta.env.VITE_API_URL as string | undefined)?.replace(/\/$/, '') || '/api';
+
+// La demostración pública de GitHub Pages no puede ejecutar la API ni la base
+// de datos: con VITE_DEMO_MODE=true las peticiones se resuelven en el navegador.
+export const DEMO_MODE = import.meta.env.VITE_DEMO_MODE === 'true';
+
+export const rawFetch = (path: string, init?: RequestInit): Promise<Response> =>
+  DEMO_MODE ? demoHandle(init?.method ?? 'GET', path, init) : fetch(`${API_BASE}${path}`, init);
+
 
 export const getToken = (): string | null => {
   try {
@@ -71,7 +81,7 @@ async function request<T>(method: string, path: string, body?: unknown): Promise
   if (token) headers.Authorization = `Bearer ${token}`;
   if (body !== undefined) headers['Content-Type'] = 'application/json';
 
-  const response = await fetch(`${API_BASE}${path}`, {
+  const response = await rawFetch(path, {
     method,
     headers,
     body: body === undefined ? undefined : JSON.stringify(body),
@@ -95,7 +105,7 @@ export async function downloadFile(path: string, filename: string): Promise<void
   const headers: Record<string, string> = {};
   const token = getToken();
   if (token) headers.Authorization = `Bearer ${token}`;
-  const response = await fetch(`${API_BASE}${path}`, { headers });
+  const response = await rawFetch(path, { headers });
   if (!response.ok) throw await parseError(response);
   const blob = await response.blob();
   const url = URL.createObjectURL(blob);

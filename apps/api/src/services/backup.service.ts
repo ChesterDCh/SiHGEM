@@ -15,7 +15,7 @@ export interface BackupModule {
 /** Módulos respaldables y las tablas que los componen. */
 export const BACKUP_MODULES: BackupModule[] = [
   { key: 'security', label: 'Seguridad y Auditoría', file: 'Seguridad', tables: ['roles', 'permissions', 'role_permissions', 'users', 'audit_logs'] },
-  { key: 'config', label: 'Configuración', file: 'Configuracion', tables: ['entity_config', 'fiscal_years', 'accounts', 'cost_centers', 'expense_elements', 'sequences'] },
+  { key: 'config', label: 'Configuración', file: 'Configuracion', tables: ['entity_config', 'maintenance_state', 'fiscal_years', 'accounts', 'cost_centers', 'expense_elements', 'sequences'] },
   { key: 'accounting', label: 'Contabilidad', file: 'Contabilidad', tables: ['journal_entries', 'journal_lines'] },
   { key: 'billing', label: 'Facturación', file: 'Facturacion', tables: ['customers', 'invoices', 'invoice_lines', 'credit_notes'] },
   { key: 'finance', label: 'Finanzas', file: 'Finanzas', tables: ['bank_accounts', 'receipts', 'payments', 'loans', 'loan_installments'] },
@@ -30,7 +30,7 @@ export const BACKUP_MODULES: BackupModule[] = [
 /** Orden seguro para restaurar respetando claves foráneas. */
 const RESTORE_ORDER = [
   'roles', 'permissions', 'role_permissions', 'users',
-  'entity_config', 'fiscal_years', 'accounts', 'cost_centers', 'expense_elements', 'sequences',
+  'entity_config', 'maintenance_state', 'fiscal_years', 'accounts', 'cost_centers', 'expense_elements', 'sequences',
   'customers', 'warehouses', 'products', 'inventory_stock', 'inventory_lots',
   'bank_accounts', 'employees', 'payroll_settings', 'energy_equipment', 'vehicles',
   'journal_entries', 'journal_lines',
