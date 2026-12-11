@@ -1,0 +1,22 @@
+{
+  "name": "sihgem",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SiHGEM - Sistema Integral Híbrido de Gestión Empresarial Mixta",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:api": "npm run dev -w @sihgem/api",
+    "dev:web": "npm run dev -w @sihgem/web",
+    "build": "npm run build -w @sihgem/api && npm run build -w @sihgem/web",
+    "start": "npm run start -w @sihgem/api",
+    "db:generate": "npm run db:generate -w @sihgem/api",
+    "db:push": "npm run db:push -w @sihgem/api",
+    "db:migrate": "npm run db:migrate -w @sihgem/api",
+    "db:seed": "npm run db:seed -w @sihgem/api",
+    "db:reset": "npm run db:reset -w @sihgem/api",
+    "setup": "npm run db:generate && npm run db:push && npm run db:seed"
+  }
+}

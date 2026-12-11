@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+*.log
+coverage/
+uploads/
+backups/
+.pgdata/
+.pgbin/
+*.tsbuildinfo
+.DS_Store
