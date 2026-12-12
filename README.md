@@ -91,6 +91,28 @@ http://localhost/<carpeta-del-proyecto>/installer/
 
 El asistente comprueba requisitos, crea la base de datos, solicita los datos de la entidad, permite elegir módulos, crea el administrador (por defecto `root` / `Admin123*`) y deja la plataforma limpia, sin datos de ejemplo. El primer acceso obliga a cambiar la contraseña y muestra un tour guiado por los módulos. También lo reciben los trabajadores creados desde Recursos Humanos.
 
+### Capturas del instalador
+
+**1. Requisitos del servidor** (PHP, extensiones, Node.js y permisos de escritura)
+
+![Requisitos del instalador](docs/capturas/instalador-1-requisitos.jpeg)
+
+**2. Datos de la entidad** (después de probar la conexión con MySQL/MariaDB)
+
+![Datos de la entidad](docs/capturas/instalador-2-entidad.jpeg)
+
+**3. Selección de módulos**
+
+![Módulos a instalar](docs/capturas/instalador-3-modulos.jpeg)
+
+**4. Administrador del sitio** (`root` / `Admin123*` por defecto)
+
+![Administrador del sitio](docs/capturas/instalador-4-administrador.jpeg)
+
+**5. Resumen e instalación**
+
+![Resumen e instalación](docs/capturas/instalador-5-resumen.jpeg)
+
 Detalles, requisitos y solución de problemas: [`installer/README.md`](installer/README.md).
 
 ## Demostración pública (GitHub Pages)
@@ -105,6 +127,16 @@ VITE_DEMO_MODE=true VITE_BASE=/SiHGEM/ npm run build
 Con `VITE_DEMO_MODE=true` las peticiones se resuelven con una API emulada en el navegador y los datos se guardan en `localStorage`. La plataforma arranca vacía (solo configuración y catálogos), las notificaciones se generan a partir de la actividad real y cada 2 meses se reinicia la actividad; a los 366 días se formatea todo excepto usuarios, credenciales y configuración base.
 
 La demostración pública tiene un **período de prueba de 45 días** desde el primer uso en cada navegador. Al vencer, la web muestra una pantalla que solicita el paquete de instalación de SiHGEM en lugar del login. El contador se guarda en `localStorage` y el mantenimiento periódico no lo reinicia.
+
+### Capturas de la demostración
+
+Acceso a la demo pública, con los días de prueba restantes en el pie:
+
+![Login de la demostración](docs/capturas/login-demo.jpeg)
+
+Al vencer los 45 días se solicita el paquete de instalación:
+
+![Período de prueba finalizado](docs/capturas/demo-prueba-finalizada.jpeg)
 
 ### Publicación en GitHub Pages
 
